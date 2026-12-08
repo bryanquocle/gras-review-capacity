@@ -1,5 +1,6 @@
 # GRAS review capacity: data and code behind a public comment to FDA
-n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984523.svg)](https://doi.org/10.5281/zenodo.24984523)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984523.svg)](https://doi.org/10.5281/zenodo.24984523)
 
 This repository holds the data, code and outputs behind a public comment on FDA's proposed rule making GRAS notification mandatory (Docket [FDA-2025-N-3262](https://www.regulations.gov/docket/FDA-2025-N-3262), 91 FR 51834, August 11, 2026). The comment was filed on December 8, 2026.
 
