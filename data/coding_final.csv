@@ -1,0 +1,1361 @@
+grn,class,route_A,route_B,source,substance,route_final
+1,9,conventional,conventional,ai_consensus,Soy isoflavone extract,conventional
+2,6,conventional,conventional,ai_consensus,Solin oil (low linolenic acid flaxseed oil or low linolenic acid linseed oil),conventional
+3,14,chemical,chemical,ai_consensus,Sodium bisulfate,chemical
+4,1,fermentation_native,fermentation_native,ai_consensus,Transglutaminase from Streptoverticillium mobaraense,fermentation_native
+5,12,conventional,conventional,bryan,Tasteless smoke,conventional
+6,14,chemical,chemical,ai_consensus,Dioctyl sodium sulfosuccinate,chemical
+7,6,fermentation_native,fermentation_native,ai_consensus,ARASCO (arachidonic acid-rich single-cell oil) and DHASCO (docosahexaenoic acid-rich single-cell oil) as sources of the fatty acids ARA (arachidonic acid) and DHA (docosahexaenoic acid),fermentation_native
+8,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pectin esterase derived from Aspergillus oryzae carrying a gene encoding pectin esterase from Aspergillus aculeatus,fermentation_engineered
+9,6,chemical,chemical,bryan,Polyglycerol polyricinoleic acid,chemical
+10,1,fermentation_engineered,fermentation_engineered,ai_consensus,Exopeptidase derived from Aspergillus oryzae carrying a gene encoding a leucine aminopeptidase from Aspergillus sojae,fermentation_engineered
+11,7,conventional,conventional,ai_consensus,Calcium casein peptone-calcium phosphate,conventional
+12,9,conventional,conventional,ai_consensus,Mesquite wood alcoholic extract,conventional
+13,9,conventional,conventional,ai_consensus,Botanicals: Chrysanthemum; Licorice; Jellywort AND Honeysuckle; Lophatherum; Mulberry leaf; Frangipani; Selfheal; Sophora flower bud,conventional
+14,12,chemical,chemical,bryan,Hydrogen peroxide,chemical
+15,12,conventional,conventional,bryan,Tasteless smoke,conventional
+16,6,conventional,conventional,ai_consensus,Menhaden oil,conventional
+17,8,conventional,conventional,ai_consensus,Arabinogalactan,conventional
+18,9,conventional,conventional,ai_consensus,Mesquite ( Prosopis spp.) wood alcoholic extract,conventional
+19,11,chemical,chemical,ai_consensus,Ferrous bisglycinate chelate,chemical
+20,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pullulanase derived from Bacillus subtilis carrying a gene encoding pullulanase from Bacillus naganoensis,fermentation_engineered
+21,7,conventional,conventional,ai_consensus,Pork collagen,conventional
+22,1,fermentation_engineered,fermentation_engineered,ai_consensus,alpha-Amylase derived from Bacillus licheniformis carrying a gene encoding a modified alpha-amylase derived from Bacillus lichenformis and Bacillus amyloliquefaciens,fermentation_engineered
+23,7,conventional,conventional,ai_consensus,Protein preparation from animal blood,conventional
+24,1,fermentation_engineered,fermentation_engineered,ai_consensus,alpha-Amylase derived from Bacillus licheniformis carrying a gene encoding alpha-amylase from Bacillus stearothermophilus,fermentation_engineered
+25,9,conventional,conventional,ai_consensus,"Extract of Garcinia kola seed (""bitter cola"")",conventional
+26,7,conventional,conventional,ai_consensus,Isolated wheat protein,conventional
+27,1,fermentation_native,fermentation_native,ai_consensus,Dextranase from Chaetomium gracile,fermentation_native
+28,11,conventional,conventional,ai_consensus,Seaweed-derived calcium,conventional
+29,1,fermentation_native,fermentation_native,ai_consensus,Transglutaminase from Streptoverticillium mobaraense,fermentation_native
+30,9,conventional,conventional,ai_consensus,Crospovidone-cranberry juice extract,conventional
+31,12,chemical,chemical,ai_consensus,Cetylpyridinium chloride,chemical
+32,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pectin lyase derived from Trichoderma reesei carrying a gene encoding pectin lyase from Aspergillus niger,fermentation_engineered
+33,6,conventional,conventional,ai_consensus,Low erucic acid oil derived from Brassica juncea,conventional
+34,1,fermentation_engineered,fermentation_engineered,ai_consensus,Aspartic proteinase derived from Aspergillus oryzae carrying a gene encoding aspartic proteinase from Rhizomucor miehei,fermentation_engineered
+35,6,conventional,conventional,ai_consensus,Hempseed oil,conventional
+36,9,conventional,conventional,bryan,Chromium picolinate; Ginkgo biloba leaf extract; and Ginseng extract,conventional
+37,7,conventional,conventional,ai_consensus,Whey protein isolate and dairy product solids,conventional
+38,12,chemical,chemical,ai_consensus,Cetylpyridinium chloride,chemical
+39,6,conventional,conventional,ai_consensus,Tall oil phytosterols,conventional
+40,12,chemical,chemical,ai_consensus,Mineral oil,chemical
+41,6,fermentation_native,fermentation_native,ai_consensus,DHASCO (docosahexaenoic acid-rich single-cell oil) and ARASCO (arachidonic acid-rich single-cell oil),fermentation_native
+42,7,conventional,conventional,ai_consensus,Milk-derived lactoferrin,conventional
+43,1,fermentation_engineered,fermentation_engineered,bryan,Lipase derived from Aspergillus oryzae carrying a gene encoding lipase from Thermomyces lanuginosus,fermentation_engineered
+44,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Fructooligosaccharide,enzymatic_conversion
+45,5,enzymatic_conversion,enzymatic_conversion,bryan,Trehalose,enzymatic_conversion
+46,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Gamma cyclodextrin,enzymatic_conversion
+47,8,conventional,conventional,ai_consensus,Arabinogalactan from Larix occidentalis,conventional
+48,6,chemical,conventional,ai_consensus,Vegetable oil phytosterol esters,disputed
+49,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium lactis strain Bb12 and Streptococcus thermophilus strain Th4,fermentation_native
+50,6,chemical,chemical,ai_consensus,Bohenin,chemical
+51,8,conventional,conventional,bryan,Cassia gum from Cassia tora/obtusifolia,conventional
+52,11,conventional,conventional,ai_consensus,Whey mineral concentrate,conventional
+53,6,chemical,conventional,bryan,Phytosterol esters,disputed
+54,1,fermentation_engineered,fermentation_engineered,ai_consensus,Xylanase derived from Fusarium venenatum carrying a gene encoding xylanase from Thermomyces lanuginosus,fermentation_engineered
+55,1,fermentation_native,fermentation_native,ai_consensus,Transglutaminase from Streptoverticillium mobaraense,fermentation_native
+56,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Diacylglycerol oil,enzymatic_conversion
+57,12,chemical,chemical,ai_consensus,Argon gas,chemical
+58,8,conventional,conventional,ai_consensus,Gum arabic,conventional
+59,5,chemical,chemical,ai_consensus,Hydrogenated starch hydrolysate,chemical
+60,14,chemical,chemical,ai_consensus,Potassium bisulfate,chemical
+61,6,chemical,conventional,ai_consensus,Plant sterols/Plant sterol esters,disputed
+62,12,chemical,chemical,ai_consensus,"Chlorine dioxide generated from particles (<30μm) composed of sodium polyphosphate, magnesium sulfate, sodium silicate and sodium chlorite that are incorporated into low density polyethylene (LDPE) food-packaging films, at levels not exceeding 17.5 micrograms chlorite/in 2 of finished package film.",chemical
+63,12,conventional,conventional,ai_consensus,Hops beta acids,conventional
+64,12,conventional,conventional,ai_consensus,Egg white lysozyme,conventional
+65,12,fermentation_native,fermentation_native,ai_consensus,Nisin,fermentation_native
+66,9,conventional,conventional,ai_consensus,Milk thistle extract,conventional
+67,7,conventional,conventional,ai_consensus,Milk-derived lactoferrin,conventional
+68,1,fermentation_native,fermentation_native,ai_consensus,Lipase from Penicillium camembertii,fermentation_native
+69,6,chemical,conventional,ai_consensus,Behenic acid,disputed
+70,6,chemical,chemical,ai_consensus,Stearyl alcohol,chemical
+71,12,chemical,chemical,ai_consensus,"White mineral oil, USP (viscosity ISO 100 )",chemical
+72,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pullulanase derived from Bacillus licheniformis carrying a gene encoding pullulanase from B. deramificans,fermentation_engineered
+73,8,conventional,conventional,ai_consensus,Shrimp-derived chitosan,conventional
+74,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Beta-cyclodextrin,enzymatic_conversion
+75,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase derived from Aspergillus oryzae carrying a gene encoding lipase from Fusarium oxysporum,fermentation_engineered
+76,5,fermentation_native,fermentation_native,ai_consensus,Erythritol,fermentation_native
+77,7,conventional,conventional,ai_consensus,Milk-derived lactoferrin,conventional
+78,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,D-Tagatose,enzymatic_conversion
+79,1,fermentation_engineered,fermentation_engineered,ai_consensus,alpha-Amylase derived from Bacillus licheniformis carrying a gene encoding a modified alpha-amylase from Bacillus licheniformis,fermentation_engineered
+80,6,fermentation_native,fermentation_native,bryan,ARASCO (arachidonic acid-rich single-cell oil),fermentation_native
+81,1,fermentation_native,fermentation_native,ai_consensus,Lipase from Candida rugosa,fermentation_native
+82,12,chemical,chemical,ai_consensus,"1,1,1,2-Tetrafluoroethane (HFC-134a)",chemical
+83,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+84,8,conventional,conventional,ai_consensus,Arabinogalactan from Eastern Larch ( Larix laricina ),conventional
+85,1,fermentation_native,fermentation_native,ai_consensus,Isoamylase from Pseudomonas amyloderamosa,fermentation_native
+86,7,conventional,conventional,ai_consensus,"Coagulated potato protein, hydrolyzed potato protein, or clarified hydrolyzed potato protein",conventional
+87,12,chemical,conventional,ai_consensus,Composite filtration media (diatomaceous earth and perlite),disputed
+88,1,fermentation_native,fermentation_native,ai_consensus,Invertase enzyme preparation from Saccharomyces cerevisiae and lactase enzyme preparation from Kluyveromyces marxianus,fermentation_native
+89,1,fermentation_native,fermentation_native,ai_consensus,"Five enzyme preparations from Aspergillus niger : Carbohydrase enzyme preparation, catalase enzyme preparation, glucose oxidase enzyme preparation, pectinase enzyme preparation, and protease enzyme preparation",fermentation_native
+90,1,fermentation_native,fermentation_native,ai_consensus,"Carbohydrase enzyme preparation from Aspergillus oryzae , protease enzyme preparation from Aspergillus oryzae , and carbohydrase enzyme preparation from Rhizopus oryzae",fermentation_native
+91,13,fermentation_native,fermentation_native,ai_consensus,Mycoprotein,fermentation_native
+92,6,chemical,chemical,bryan,Sucrose fatty acid esters,chemical
+93,9,conventional,conventional,ai_consensus,Grape seed extract and grape skin extract,conventional
+94,6,fermentation_native,fermentation_native,ai_consensus,Docosahexaenoic acid-rich oil from tuna (DHA-rich tuna oil) and arachidonic acid-rich oil from Mortierella alpina (AA-rich fungal oil),fermentation_native
+95,1,fermentation_native,fermentation_native,ai_consensus,Transglutaminase from Streptoverticillium mobaraense,fermentation_native
+96,9,conventional,conventional,bryan,Silk protein food powder,conventional
+97,6,conventional,conventional,bryan_same_substance,Tuna oil,conventional
+98,6,conventional,conventional,ai_consensus,Small planktivorous pelagic fish body oil,conventional
+99,8,fermentation_native,fermentation_native,bryan,Pullulan,fermentation_native
+100,5,fermentation_native,fermentation_native,bryan,D-Ribose,fermentation_native
+101,13,conventional,fermentation_native,bryan_same_substance,Spirulina,conventional
+102,6,conventional,conventional,ai_consensus,Small planktivorous pelagic fish body oil,conventional
+103,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase enzyme preparation from Aspergillus oryzae carrying a gene constructed from a modified Thermomyces lanuginosus lipase gene and a portion of the Fusarium oxysporum lipase gene,fermentation_engineered
+104,6,chemical,chemical,bryan,Sucrose acetate isobutyrate,chemical
+105,6,conventional,conventional,ai_consensus,Fish oil concentrate,conventional
+106,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucose oxidase enzyme preparation from Aspergillus oryzae carrying a gene encoding a glucose oxidase from Aspergillus niger,fermentation_engineered
+107,8,chemical,chemical,ai_consensus,Polydextrose,chemical
+108,14,chemical,chemical,ai_consensus,Glycerol ester of gum rosin,chemical
+109,6,conventional,conventional,bryan_same_substance,Tuna oil,conventional
+110,10,conventional,conventional,ai_consensus,Lutein esters,conventional
+111,1,fermentation_native,fermentation_native,ai_consensus,Lipase enzyme preparation from Aspergillus niger,fermentation_native
+112,6,conventional,conventional,ai_consensus,Phytosterols,conventional
+113,1,fermentation_native,fermentation_native,ai_consensus,Lipase enzyme preparation from Aspergillus oryzae,fermentation_native
+114,1,fermentation_native,fermentation_native,ai_consensus,Pectate lyase enzyme preparation from Bacillus subtilis,fermentation_native
+115,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Diacylglycerol oil,enzymatic_conversion
+116,8,conventional,conventional,ai_consensus,Carrot fiber,conventional
+117,3,fermentation_engineered,fermentation_engineered,ai_consensus,Ice structuring protein preparation,fermentation_engineered
+118,8,conventional,conventional,ai_consensus,Inulin,conventional
+119,10,chemical,chemical,bryan,Synthetic lycopene,chemical
+120,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae strain ML01 carrying a gene encoding the malolactic enzyme from Oenococcus oeni and a gene encoding malate permease from Schizosaccharomyces pombe,fermentation_engineered
+121,8,fermentation_native,fermentation_native,bryan_same_substance,Xanthan gum,fermentation_native
+122,1,fermentation_engineered,fermentation_engineered,ai_consensus,Laccase enzyme preparation produced by Aspergillus oryzae expressing the gene encoding a laccase from Myceliophthora thermophila,fermentation_engineered
+123,9,conventional,conventional,ai_consensus,Laminaria japonica broth and extract powder,conventional
+124,9,conventional,conventional,ai_consensus,Grape seed extract,conventional
+125,9,conventional,conventional,ai_consensus,Grape seed extract and grape pomace extract,conventional
+126,1,fermentation_engineered,fermentation_engineered,ai_consensus,alpha-Amylase enzyme preparation from Pseudomonas fluorescens Biovar I expressing a gene encoding a hybrid alpha-amylase derived from three microorganisms within the order Thermococcales,fermentation_engineered
+127,13,conventional,fermentation_native,ai_consensus,"Spirulina, the dried biomass of Arthrospira platensis",conventional
+128,12,fermentation_native,fermentation_native,ai_consensus,Skim milk or dextrose cultured with Propionibacterium freudenreichii subsp. shermanii,fermentation_native
+129,6,chemical,chemical,bryan,Sucrose fatty acid esters,chemical
+130,7,conventional,conventional,ai_consensus,Bovine milk-derived lactoferrin,conventional
+131,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,High 2-palmitic vegetable oil,enzymatic_conversion
+132,1,fermentation_native,fermentation_native,ai_consensus,Lactase enzyme preparation from Aspergillus niger,fermentation_native
+133,12,conventional,conventional,ai_consensus,Volatile oil of mustard,conventional
+134,7,conventional,enzymatic_conversion,ai_consensus,Soy protein hydrolyzate with enzyme-modified lecithin,disputed
+135,12,fermentation_native,fermentation_native,bryan,ε-Polylysine,fermentation_native
+136,11,chemical,chemical,bryan,Calcium gluconate,chemical
+137,6,fermentation_native,fermentation_native,ai_consensus,Algal oil ( Schizochytrium sp.),fermentation_native
+138,6,conventional,conventional,ai_consensus,Fish oil,conventional
+139,8,conventional,conventional,ai_consensus,Cassia gum,conventional
+140,10,conventional,conventional,ai_consensus,Crystalline lutein,conventional
+141,14,chemical,chemical,bryan_same_substance,Polyvinyl alcohol,chemical
+142,1,fermentation_engineered,fermentation_engineered,bryan,Phospholipase enzyme preparation from Aspergillus oryzae expressing the gene encoding a phospholipase A1 from Fusarium venenatum,fermentation_engineered
+143,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+144,14,fermentation_native,unclear,ai_consensus,Adenosine 5'-monophosphoric acid and its monosodium and disodium salts,fermentation_native
+145,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase A2 enzyme preparation from Streptomyces violaceoruber,fermentation_native
+146,6,conventional,conventional,ai_consensus,Salmon oil,conventional
+147,7,conventional,conventional,ai_consensus,"Extracted "" seafood species "" protein",conventional
+148,6,chemical,chemical,ai_consensus,Vegetable oil conjugated linoleic acid preparation,chemical
+149,1,fermentation_native,fermentation_native,bryan,Beta-glucanase enzyme preparation from Trichoderma harzianum,fermentation_native
+150,11,fermentation_native,conventional,ai_consensus,Glucosamine hydrochloride prepared from chitin obtained from Aspergillus niger,disputed
+151,12,unclear,chemical,ai_consensus,Ethanol (ethyl alcohol),chemical
+152,11,chemical,chemical,ai_consensus,Sodium iron EDTA,chemical
+153,6,chemical,chemical,ai_consensus,Conjugated linoleic acid,chemical
+154,15,conventional,conventional,class15_override,Dried orange pulp,conventional
+155,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,alpha -Cyclodextrin,enzymatic_conversion
+156,10,conventional,conventional,ai_consensus,"Tomato lycopene extract 6 percent, tomato lycopene extract 1.5 percent, and crystallized tomato lycopene extract",conventional
+157,12,chemical,chemical,bryan,Calcium propionate (alternative method of manufacture),chemical
+158,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase preparation from Aspergillus niger expressing a gene encoding a lipase from Candida antartica,fermentation_engineered
+159,2,fermentation_native,fermentation_native,ai_consensus,Carnobacterium maltaromaticum strain CB1,fermentation_native
+160,6,fermentation_native,fermentation_native,ai_consensus,Micro-algal oil ( Ulkenia sp.),fermentation_native
+161,12,chemical,chemical,ai_consensus,"Chlorine dioxide, generated using sodium chlorite in calcined or sulfated kaolin clay",chemical
+162,3,fermentation_engineered,fermentation_engineered,ai_consensus,Lactoferrin (human) purified from rice,fermentation_engineered
+163,15,conventional,conventional,bryan,Tomato pulp powder,conventional
+164,12,chemical,chemical,ai_consensus,Lauramide arginine ethyl ester,chemical
+165,12,conventional,conventional,bryan,Quillaia extract type 1,conventional
+166,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+167,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+168,7,conventional,conventional,ai_consensus,Poultry protein,conventional
+169,7,conventional,conventional,ai_consensus,Bovine globulin,conventional
+170,8,conventional,conventional,ai_consensus,Shrimp-derived chitosan,conventional
+171,2,fermentation_native,fermentation_native,ai_consensus,"Lactobacillus acidophilus , Lactobacillus lactis , and Pediococcus acidilactici",fermentation_native
+172,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Isomalto-oligosaccharide,enzymatic_conversion
+173,10,fermentation_native,fermentation_native,ai_consensus,Lycopene from Blakeslea trispora,fermentation_native
+174,3,fermentation_engineered,fermentation_engineered,ai_consensus,Lysozyme (human) enzyme preparation from rice,fermentation_engineered
+175,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae strain ECMo01 with enhanced expression of urea amidolyase,fermentation_engineered
+176,6,chemical,conventional,ai_consensus,Plant sterols and plant sterol esters from vegetable oils or sterols/stanols from tall oil,disputed
+177,6,chemical,conventional,bryan,Plant sterol esters,disputed
+178,11,chemical,chemical,ai_consensus,Sodium iron EDTA,chemical
+179,6,chemical,chemical,bryan_same_substance,Polyglycerol polyricinoleic acid,chemical
+180,12,conventional,conventional,ai_consensus,Allyl isothiocyanate,conventional
+181,6,conventional,conventional,ai_consensus,Phytosterols,conventional
+182,12,conventional,conventional,bryan,Hydrolyzed wheat gluten isolate; pea protein isolate,conventional
+183,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase A2 enzyme preparation from Aspergillus niger expressing a gene encoding a porcine phospholipase A2,fermentation_engineered
+184,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Isomaltulose,enzymatic_conversion
+185,10,conventional,conventional,bryan,Concentrated tomato lycopene extract,conventional
+186,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Soy lecithin enzymatically modified to have increased phosphatidylserine,enzymatic_conversion
+187,14,chemical,chemical,bryan,L(+) Tartaric acid (alternative method of manufacture),chemical
+188,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+189,7,conventional,conventional,ai_consensus,Lactoferrin (human) purified from bovine milk,conventional
+190,8,chemical,chemical,ai_consensus,Hydroxypropyl methylcellulose,chemical
+191,3,fermentation_engineered,fermentation_engineered,ai_consensus,Human lysozyme purified from rice,fermentation_engineered
+192,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,High 2-palmitic vegetable oil,enzymatic_conversion
+193,6,conventional,conventional,ai_consensus,Fish oil (predominantly sardine and anchovy); tuna oil,conventional
+194,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+195,1,fermentation_native,fermentation_native,ai_consensus,Mixed beta-Glucanase and xylanase enzyme preparation from Humicola insolens,fermentation_native
+196,7,conventional,conventional,ai_consensus,Bovine milk basic protein fraction,conventional
+197,6,enzymatic_conversion,enzymatic_conversion,bryan,Phosphatidylserine,enzymatic_conversion
+198,12,fermentation_native,fermentation_native,ai_consensus,Bacteriophage P100 preparation from Listeria innocua,fermentation_native
+199,7,conventional,enzymatic_conversion,ai_consensus,Concentrated hydrolyzed milk protein,disputed
+200,6,enzymatic_conversion,enzymatic_conversion,bryan,Tailored triglycerides enriched in omega-3 fatty acids from fish oil,enzymatic_conversion
+201,1,fermentation_engineered,fermentation_engineered,ai_consensus,Asparaginase enzyme preparation from Aspergillus oryzae expressing the asparaginase gene from A. oryzae,fermentation_engineered
+202,14,chemical,chemical,ai_consensus,Polyoxyethanyl-alpha-tocopheryl sebacate (PTS),chemical
+203,14,chemical,chemical,bryan_same_substance,Erythritol fatty acid esters,chemical
+204,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase C enzyme preparation from Pichia pastoris expressing a heterologous phospholipase C gene,fermentation_engineered
+205,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pullulanase enzyme preparation from Bacillus subtilis expressing the pullulanase gene from B. acidopullulyticus,fermentation_engineered
+206,6,chemical,enzymatic_conversion,ai_consensus,Phytosterol esters and diglycerides resulting from transesterification of vegetable oils/fats with phytosterols,disputed
+207,8,conventional,conventional,bryan_same_substance,Barley fiber,conventional
+208,5,fermentation_native,fermentation_native,ai_consensus,Erythritol,fermentation_native
+209,11,unclear,unclear,bryan,L-theanine,unclear
+210,9,conventional,conventional,ai_consensus,Water soluble tomato concentrate,conventional
+211,8,fermentation_native,fermentation_native,bryan,Xanthan gum (lower pyruvate levels),fermentation_native
+212,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase A2 enzyme preparation from Streptomyces violaceruber expressing a gene encoding phospholipase A2 from the same species,fermentation_engineered
+213,8,chemical,chemical,ai_consensus,Hydroxypropyl methylcellulose - expanded substitution pattern (HPMC-ESP),chemical
+214,1,fermentation_engineered,fermentation_engineered,ai_consensus,Asparaginase enzyme preparation from Aspergillus niger expressing the asparaginase gene from A. niger,fermentation_engineered
+215,9,conventional,conventional,ai_consensus,Actinidia arguta extract,conventional
+216,1,fermentation_native,fermentation_native,ai_consensus,Lipase enzyme preparation from Rhizopus oryzae,fermentation_native
+217,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Tailored triglycerides containing approximately 12 percent medium-chain fatty acids,enzymatic_conversion
+218,12,fermentation_native,fermentation_native,ai_consensus,Bacteriophage P100 preparation from Listeria innocua,fermentation_native
+219,6,chemical,chemical,ai_consensus,Ammonium phosphatide,chemical
+220,9,conventional,enzymatic_conversion,bryan,alpha-Glycosyl isoquercitrin,disputed
+221,10,conventional,conventional,bryan,Suspended lutein,conventional
+222,6,chemical,chemical,ai_consensus,Citric acid esters of mono- and diglycerides,chemical
+223,6,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Phosphatidylserine,enzymatic_conversion
+224,9,conventional,unclear,ai_consensus,trans-Resveratrol,conventional
+225,9,conventional,conventional,ai_consensus,Catechins from green tea extract,conventional
+226,6,conventional,conventional,ai_consensus,Lecithin derived from krill,conventional
+227,6,chemical,chemical,ai_consensus,Olestra,chemical
+228,12,chemical,chemical,ai_consensus,Sodium nitrite embedded on one side of a food packaging film at a maximum level of 113 milligrams per square meter,chemical
+229,11,chemical,chemical,ai_consensus,Methylsulfonylmethane,chemical
+230,1,fermentation_engineered,fermentation_engineered,ai_consensus,Chymosin enzyme preparation from Trichoderma reesei expressing the bovine prochymosin B gene,fermentation_engineered
+231,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus casei subsp. rhamnosus strain GG,fermentation_native
+232,6,chemical,chemical,ai_consensus,Conjugated linoleic acid isomers,chemical
+233,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Combination of galacto-oligosaccharides and polydextrose,enzymatic_conversion
+234,7,conventional,conventional,ai_consensus,Bovine globulin,conventional
+235,3,fermentation_engineered,fermentation_engineered,ai_consensus,Human lactoferrin purified from rice,fermentation_engineered
+236,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+237,12,chemical,chemical,ai_consensus,Alkyl polyglycosides,chemical
+238,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase enzyme preparation derived from Hansenula polymorpha expressing a gene encoding a lipase from Fusarium heterosporum,fermentation_engineered
+239,8,conventional,conventional,ai_consensus,Bakers yeast beta-glucan,conventional
+240,12,fermentation_native,fermentation_native,ai_consensus,"Corn, cane, or beet sugar cultured with Lactobacillus paracasei subsp. paracasei , Bacillus coagulans LA-1, or Propionibacterium freudenreichii subsp. shermanii , or mixtures of these microorganisms",fermentation_native
+241,11,fermentation_native,fermentation_native,ai_consensus,High-selenium yeast,fermentation_native
+242,6,conventional,conventional,ai_consensus,Krill oil,conventional
+243,5,fermentation_native,fermentation_native,bryan,D-Ribose,fermentation_native
+244,11,fermentation_native,fermentation_native,ai_consensus,Glutathione,fermentation_native
+245,11,fermentation_native,fermentation_native,ai_consensus,Menaquinone-7,fermentation_native
+246,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Isomalto-oligosaccharide mixture,enzymatic_conversion
+247,8,conventional,conventional,bryan,Modified gum acacia,conventional
+248,6,chemical,chemical,bryan,"Sucrose fatty acid esters (i.e., sucrose monoesters of lauric acid, palmitic acid, and stearic acid) manufactured by reaction of sucrose with vinyl esters of lauric, palmitic, and stearic acids",chemical
+249,9,chemical,chemical,ai_consensus,Synthetic dihydrocapsiate,chemical
+250,6,conventional,conventional,ai_consensus,Plant sterols and stanols from pine trees,conventional
+251,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+252,5,conventional,conventional,ai_consensus,Rebaudioside A purified from Stevia rebaudiana (Bertoni) Bertoni,conventional
+253,5,conventional,conventional,ai_consensus,Rebaudioside A purified from Stevia rebaudiana (Bertoni) Bertoni,conventional
+254,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus reuteri strain DSM 17938,fermentation_native
+255,7,conventional,conventional,ai_consensus,Bovine globulin,conventional
+256,6,conventional,conventional,bryan,High linolenic acid flaxseed oil,conventional
+257,11,fermentation_native,unclear,ai_consensus,gamma -Amino butyric acid,fermentation_native
+258,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Sucromalt,enzymatic_conversion
+259,9,conventional,conventional,ai_consensus,Catechins from green tea extract,conventional
+260,11,fermentation_native,fermentation_native,ai_consensus,High-selenium yeast,fermentation_native
+261,8,conventional,conventional,bryan,Oat hull fiber,conventional
+262,7,conventional,conventional,ai_consensus,Sweet lupin protein,conventional
+263,8,conventional,conventional,ai_consensus,Sweet lupin fiber,conventional
+264,15,conventional,conventional,bryan,Sweet lupin flour,conventional
+265,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glycerophospholipid cholesterol acyltransferase (GCAT) enzyme preparation from Bacillus licheniformis expressing a modified GCAT gene from Aeromonas salmonicida subsp. salmonicida,fermentation_engineered
+266,6,chemical,chemical,ai_consensus,Polyglycerol polyricinoleate,chemical
+267,1,fermentation_native,fermentation_native,bryan,Protein glutaminase enzyme preparation derived from Chryseobacterium proteolyticum,fermentation_native
+268,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum strain BB536,fermentation_native
+269,6,chemical,chemical,ai_consensus,Polyglycerol fatty acid esters with a degree of polymerization of 11 to 40 for the polyglycerol backbone,chemical
+270,6,chemical,chemical,bryan_same_substance,Polyglycerol polyricinoleic acid,chemical
+271,11,chemical,chemical,ai_consensus,Ferrous ammonium phosphate,chemical
+272,11,conventional,chemical,bryan,"Triple salt of magnesium, ammonium, and potassium chloride, hexahydrate",disputed
+273,15,conventional,conventional,bryan,Baobab ( Adansonia digitata ) dried fruit pulp,conventional
+274,1,fermentation_engineered,fermentation_engineered,ai_consensus,Branching glycosyltransferase enzyme preparation from Bacillus subtilis expressing a branching glycosyltransferase gene from Rhodothermus obamensis,fermentation_engineered
+275,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A as the principal component,conventional
+276,13,conventional,fermentation_native,ai_consensus,Dunaliella bardawil alga,conventional
+277,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltotetraohydrolase enzyme preparation from Bacillus licheniformis expressing a modified maltotetraohydrolase gene from Pseudomonas stutzeri,fermentation_engineered
+278,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+279,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Phosphatidylserine derived from fish,enzymatic_conversion
+280,15,conventional,conventional,class15_override,Whole and milled flaxseed,conventional
+281,2,fermentation_engineered,fermentation_native,ai_consensus,Lactobacillus rhamnosus strain HN001 produced in a milk-based medium,disputed
+282,5,conventional,conventional,bryan,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+283,6,unclear,conventional,ai_consensus,Stearidonic acid soybean oil,conventional
+284,12,fermentation_native,conventional,bryan,Bakers yeast mannoprotein,disputed
+285,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+286,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+287,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+288,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus rhamnosus strain HN001,fermentation_native
+289,12,fermentation_native,fermentation_native,ai_consensus,Colicin E1 purified from Escherichia coli,fermentation_native
+290,11,fermentation_native,unclear,ai_consensus,L-arginine,fermentation_native
+291,10,conventional,conventional,ai_consensus,Crystalline lutein,conventional
+292,1,fermentation_engineered,fermentation_engineered,ai_consensus,Cellulase enzyme preparation derived from a genetically modified strain of Myceliophthora thermophila,fermentation_engineered
+293,11,fermentation_native,fermentation_native,ai_consensus,Glutathione,fermentation_native
+294,10,conventional,conventional,ai_consensus,Haematococcus pluvialis extract containing astaxanthin esters,conventional
+295,9,conventional,conventional,ai_consensus,Aqueous extract of Emblica officinalis,conventional
+296,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase enzyme preparation from a genetically modified strain of Aspergillus niger,fermentation_engineered
+297,14,chemical,chemical,bryan,Erythritol fatty acid esters,chemical
+298,14,chemical,chemical,ai_consensus,Silicon dioxide,chemical
+299,10,fermentation_engineered,fermentation_engineered,ai_consensus,Lycopene from Escherichia coli expressing lycopene biosynthetic enzymes,fermentation_engineered
+300,14,chemical,chemical,bryan,Trisodium diphosphate,chemical
+301,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extract (SGFE),conventional
+302,14,unclear,unclear,ai_consensus,"1,3-propanediol",unclear
+303,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+304,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+305,2,fermentation_native,fermentation_native,ai_consensus,Carnobacterium maltaromaticum strain CB1 (viable and heat-treated),fermentation_native
+306,6,conventional,conventional,ai_consensus,Soybean oil with reduced palmitic and linolenic acids and increased oleic acid,conventional
+307,11,conventional,conventional,ai_consensus,Palm oil-derived tocols with tocotrienols and α-tocopherol as the principal components,conventional
+308,11,fermentation_native,unclear,ai_consensus,L-leucine,fermentation_native
+309,8,fermentation_native,fermentation_native,ai_consensus,Beta-glucan derived from Aureobasidium pullulans,fermentation_native
+310,8,conventional,conventional,ai_consensus,Potato fiber,conventional
+311,6,enzymatic_conversion,conventional,ai_consensus,Krill-based phosphatidylserine,disputed
+312,9,chemical,chemical,ai_consensus,Synthetic dihydrocapsiate,chemical
+313,7,conventional,conventional,ai_consensus,Beef protein,conventional
+314,7,conventional,conventional,ai_consensus,Pork protein,conventional
+315,1,fermentation_engineered,fermentation_engineered,ai_consensus,Transglucosidase enzyme preparation from Trichoderma reesei expressing the gene encoding transglucosidase from Aspergillus niger,fermentation_engineered
+316,14,chemical,chemical,ai_consensus,Sodium potassium hexametaphosphate,chemical
+317,11,fermentation_native,unclear,ai_consensus,L-arginine,fermentation_native
+318,5,conventional,conventional,bryan,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+319,6,fermentation_native,fermentation_native,ai_consensus,Micro-algal oil Ulkenia sp. SAM2179,fermentation_native
+320,10,conventional,conventional,ai_consensus,"Palm oil-derived carotenoids with β-carotene, α-carotene, γ-carotene, and lycopene",conventional
+321,14,chemical,chemical,ai_consensus,Synthetic amorphous silica,chemical
+322,9,conventional,conventional,ai_consensus,Aqueous extract of Emblica officinalis,conventional
+323,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+324,2,fermentation_native,fermentation_native,ai_consensus,Heat-killed Lactobacillus plantarum,fermentation_native
+325,6,chemical,chemical,ai_consensus,Olestra,chemical
+326,6,conventional,fermentation_native,ai_consensus,Arachidonic acid rich oil from M. alpina strain I 49 -N 18,disputed
+327,7,conventional,conventional,ai_consensus,Cruciferin-rich canola/rapeseed protein isolate and napin-rich canola/rapeseed protein isolate,conventional
+328,8,fermentation_native,conventional,ai_consensus,"Polysaccharide complex of konjac glucomannan (konjac), sodium alginate, and xanthan gum (polysaccharide complex KAX)",disputed
+329,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+330,13,fermentation_native,fermentation_native,ai_consensus,Algal flour ( Chlorella protothecoides ),fermentation_native
+331,6,fermentation_native,fermentation_native,ai_consensus,Algal oil ( Chlorella protothecoides ),fermentation_native
+332,6,conventional,conventional,ai_consensus,Oil from the seeds of the Korean pine ( Pinus koraiensis ) (Korean-pine nut oil),conventional
+333,1,fermentation_engineered,fermentation_engineered,ai_consensus,Acid fungal protease enzyme preparation from Trichoderma reesei expressing the gene encoding acid fungal protease from T. reesei,fermentation_engineered
+334,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+335,6,chemical,conventional,ai_consensus,Pine tree phytosterol esters,disputed
+336,12,fermentation_native,fermentation_native,bryan_same_substance,ε-Polylysine (polylysine),fermentation_native
+337,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Enzyme-modified steviol glycosides preparation (EMSGP),enzymatic_conversion
+338,11,conventional,conventional,ai_consensus,L-theanine extracted from tea leaves ( Camellia sinensis ),conventional
+339,14,chemical,fermentation_native,ai_consensus,Polyglutamic acid,disputed
+340,9,conventional,conventional,bryan,Theobromine,conventional
+341,9,conventional,conventional,ai_consensus,Quercetin,conventional
+342,8,conventional,conventional,bryan,Oat hull fiber,conventional
+343,8,conventional,conventional,ai_consensus,Wheat bran extract composed primarily of xylo- and arabinoxylo-oligosaccharides,conventional
+344,8,conventional,conventional,bryan,Barley fiber,conventional
+345,1,fermentation_engineered,fermentation_engineered,ai_consensus,Carboxypeptidase enzyme preparation from modified Aspergillus niger,fermentation_engineered
+346,15,conventional,conventional,class15_override,Freeze-dried fruit gac powder,conventional
+347,9,unclear,chemical,bryan,Caffeine,chemical
+348,5,conventional,conventional,ai_consensus,Stevioside purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (stevioside),conventional
+349,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+350,2,fermentation_native,fermentation_native,bryan,"Saccharomyces cerevisiae strain P1Y0, a variant of S. cerevisiae parent strain UCD2034",fermentation_native
+351,13,conventional,fermentation_native,ai_consensus,Dunaliella bardawil,conventional
+352,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,D-Tagatose,enzymatic_conversion
+353,11,fermentation_native,fermentation_native,ai_consensus,High-selenium yeast,fermentation_native
+354,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+355,6,fermentation_engineered,fermentation_engineered,ai_consensus,Eicosapentaenoic acid (EPA)-rich triglyceride oil from Yarrowia lipolytica,fermentation_engineered
+356,10,conventional,conventional,ai_consensus,Haematococcus pluvialis extract containing astaxanthin esters,conventional
+357,2,fermentation_native,fermentation_native,bryan_same_substance,Lactobacillus acidophilus NCFM,fermentation_native
+358,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,"Cyclic dextrin, highly branched",enzymatic_conversion
+359,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extracts (SGFE),conventional
+360,7,conventional,enzymatic_conversion,ai_consensus,Hydrolyzed sardine protein,disputed
+361,1,unclear,unclear,ai_consensus,"1,4-α-D-glucan branching enzyme preparation",unclear
+362,11,chemical,chemical,ai_consensus,Levocarnitine,chemical
+363,14,chemical,chemical,ai_consensus,Calcium disodium ethylenediaminetetraacetic acid (EDTA) and disodium EDTA,chemical
+364,12,fermentation_native,fermentation_native,ai_consensus,"Bacteriophages LAND12, OLB1, TSRW1, DSMP1, DP1",fermentation_native
+365,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+366,8,conventional,conventional,bryan_same_substance,Oat hull fiber,conventional
+367,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+368,8,conventional,conventional,ai_consensus,Corn hull fiber,conventional
+369,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+370,8,conventional,enzymatic_conversion,ai_consensus,Xylooligosaccharide,disputed
+371,6,conventional,conventional,ai_consensus,Krill oil,conventional
+372,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucoamylase enzyme preparation from Trichoderma reesei expressing the glucoamylase gene from T. reesei (glucoamylase enzyme preparation),fermentation_engineered
+373,8,conventional,conventional,ai_consensus,Rice bran fiber,conventional
+374,14,chemical,chemical,ai_consensus,Maleated isoprenyl polymer with methoxy-polyethylene glycol (MIP-MPEG),chemical
+375,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+376,11,conventional,conventional,bryan,Milk mineral concentrate,conventional
+377,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis strain Bf-6,fermentation_native
+378,12,fermentation_native,fermentation_native,ai_consensus,"Cultured [dairy sources, sugars, wheat, malt, and fruit- and vegetable-based sources] fermented by [Streptococcus thermophilus, Bacillus coagulans, Lactobacillus acidophilus, Lactobacillus paracasei subsp. paracasei, Lactobacillus plantarum, Lactobacillus sakei, Lactobacillus bulgaricus and Proprionibacterium freudenreichii subsp. shermanii or mixtures of these strains]",fermentation_native
+379,6,conventional,conventional,bryan,Tuna oil,conventional
+380,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+381,14,chemical,conventional,ai_consensus,Phytic acid,disputed
+382,5,fermentation_native,fermentation_native,ai_consensus,Erythritol,fermentation_native
+383,14,chemical,chemical,ai_consensus,Magnesium dihydrogen pyrophosphate (MDPP),chemical
+384,6,fermentation_native,fermentation_native,ai_consensus,Algal oil derived from Chlorella protothecoides strain S106 (Cp algal oil),fermentation_native
+385,10,conventional,conventional,ai_consensus,Lutein,conventional
+386,7,conventional,conventional,ai_consensus,Canola protein isolate and hydrolyzed canola protein isolate,conventional
+387,6,chemical,conventional,ai_consensus,Plant-derived esterified and non-esterified sterols and stanols (phytosterols),disputed
+388,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+389,5,conventional,conventional,ai_consensus,Steviol glycosides with stevioside as the principal component,conventional
+390,10,conventional,conventional,bryan_same_substance,Suspended lutein,conventional
+391,13,conventional,fermentation_native,bryan,Spirulina ( Arthrospira platensis ),conventional
+392,8,enzymatic_conversion,conventional,ai_consensus,Oligofructose,disputed
+393,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+394,13,conventional,fermentation_native,ai_consensus,"Dried biomass of Arthrospira platensis , also known as Spirulina platensis (Spirulina)",conventional
+395,5,conventional,conventional,ai_consensus,Steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+396,13,fermentation_native,fermentation_native,ai_consensus,Chlorella vulgaris strain Beij,fermentation_native
+397,8,fermentation_native,fermentation_native,bryan,Chitosan from Aspergillus niger,fermentation_native
+398,6,chemical,conventional,ai_consensus,Vegetable oil and tall oil derived phytosterol and phytosterol ester formulations,disputed
+399,2,fermentation_native,fermentation_native,bryan,"Preparation of Bacillus coagulans strain GBI-30, 6086 spores",fermentation_native
+400,5,enzymatic_conversion,enzymatic_conversion,bryan,D-psicose,enzymatic_conversion
+401,5,fermentation_native,fermentation_native,ai_consensus,Erythritol,fermentation_native
+402,1,fermentation_engineered,fermentation_engineered,ai_consensus,Peroxidase enzyme preparation derived from a genetically modified strain of Aspergillus niger,fermentation_engineered
+403,11,conventional,conventional,bryan,"Carnallite sea salt (magnesium chloride, potassium chloride, salt)",conventional
+404,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,"Cyclic dextrin, highly branched",enzymatic_conversion
+405,1,fermentation_native,fermentation_native,ai_consensus,"1,4-α-glucan branching enzyme preparation from Geobacillus stearothermophilus strain TRBE14",fermentation_native
+406,1,fermentation_engineered,fermentation_engineered,ai_consensus,"1,4-α-glucan branching enzyme preparation from Bacillus subtilis strain 168 expressing the glucan branching enzyme gene from Aquifex aeolicus strain VF5",fermentation_engineered
+407,8,fermentation_native,conventional,ai_consensus,"Polysaccharide complex of konjac glucomannan (konjac), sodium alginate, and xanthan gum (polysaccharide complex KAX)",disputed
+408,12,chemical,chemical,ai_consensus,Sulfuric acid and sodium sulfate,chemical
+409,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus reuteri strain NCIMB 30242,fermentation_native
+410,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus reuteri strain DSM 17938,fermentation_native
+411,6,conventional,conventional,ai_consensus,Egg yolk-derived phospholipids,conventional
+412,12,fermentation_native,conventional,bryan,Chitin-glucan from Aspergillus niger,disputed
+413,8,fermentation_native,fermentation_native,ai_consensus,Beta glucans derived from Ganoderma lucidum mycelium,fermentation_native
+414,11,fermentation_native,fermentation_native,ai_consensus,L-lysine monohydrochloride,fermentation_native
+415,2,fermentation_native,fermentation_native,bryan,Heat-killed Propionibacterium freudenreichii ET-3 culture (powder),fermentation_native
+416,10,chemical,chemical,ai_consensus,Lutein diacetate,chemical
+417,13,conventional,fermentation_native,ai_consensus,Dried biomass of Arthrospira platensis also known as Spirulina platensis (spirulina),conventional
+418,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+419,11,chemical,unclear,ai_consensus,L-alpha-glycerylphosphorylcholine,chemical
+420,14,chemical,chemical,bryan_same_substance,Calcium acid pyrophosphate,chemical
+421,6,chemical,chemical,bryan,Sucrose fatty acid esters,chemical
+422,2,fermentation_engineered,fermentation_engineered,ai_consensus,Modified baker's yeast Saccharomyces cerevisiae,fermentation_engineered
+423,7,conventional,conventional,bryan,Cow's milk-derived lactoferrin,conventional
+424,10,conventional,conventional,ai_consensus,"C-c-phycocyanin-enriched water extract of the cyanobacterium Arthrospira maxima or Arthrospira platensis , (also known as Spirulina maxima or Spirulina platensis )",conventional
+425,6,conventional,conventional,ai_consensus,Canola oil (low erucic acid rapeseed oil),conventional
+426,8,conventional,conventional,ai_consensus,Rice hull fiber,conventional
+427,8,conventional,conventional,ai_consensus,Corn hull fiber,conventional
+428,1,fermentation_engineered,fermentation_engineered,ai_consensus,Asparaginase enzyme preparation from genetically modified Aspergillus niger,fermentation_engineered
+429,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus casei strain Shirota,fermentation_native
+430,8,conventional,conventional,bryan,Sugar beet fiber,conventional
+431,7,conventional,conventional,ai_consensus,Colostral whey protein concentrate,conventional
+432,10,chemical,chemical,ai_consensus,Lutein diacetate,chemical
+433,12,chemical,chemical,bryan,Poloxamer fatty acid esters,chemical
+434,9,conventional,conventional,bryan_same_substance,Dried aqueous extract derived from white kidney bean ( Phaseolus vulgaris ),conventional
+435,12,fermentation_native,fermentation_native,ai_consensus,Preparation consisting of six bacterial monophage specific to Salmonella enterica (monophage cocktail),fermentation_native
+436,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Enzyme-modified dextrins,enzymatic_conversion
+437,8,conventional,conventional,bryan,Beta-glucans from oat bran,conventional
+438,6,chemical,conventional,ai_consensus,Plant stanol esters,disputed
+439,14,chemical,chemical,ai_consensus,Iron complex of tartaric acid,chemical
+440,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus reuteri strain NCIMB 30242,fermentation_native
+441,11,chemical,chemical,ai_consensus,Sodium ferrous citrate,chemical
+442,12,conventional,conventional,ai_consensus,Volatile oil of mustard (white),conventional
+443,8,conventional,conventional,ai_consensus,Shrimp-derived chitosan,conventional
+444,7,conventional,conventional,ai_consensus,Milk protein concentrate and milk protein isolate,conventional
+445,2,fermentation_native,fermentation_native,ai_consensus,"Bifidobacterium animalis subsp. lactis strains HN019, Bi-07, Bl-04 and B420",fermentation_native
+446,9,conventional,conventional,ai_consensus,Red grape pomace extract,conventional
+447,7,conventional,conventional,bryan,Potato protein isolates,conventional
+448,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+449,6,enzymatic_conversion,conventional,ai_consensus,Medium chain triglycerides,disputed
+450,13,fermentation_native,fermentation_native,ai_consensus,Chlorella protothecoides S106 flour with 40-70% lipid,fermentation_native
+451,11,chemical,chemical,ai_consensus,Calcium ascorbate with added threonate,chemical
+452,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+453,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve M-16V,fermentation_native
+454,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve M-16V,fermentation_native
+455,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve M-16V,fermentation_native
+456,5,conventional,conventional,ai_consensus,Rebaudioside D purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside D),conventional
+457,2,fermentation_native,fermentation_native,ai_consensus,Bacteroides xylanisolvens strain DSM 23964,fermentation_native
+458,8,conventional,enzymatic_conversion,ai_consensus,Xylooligosaccharides,disputed
+459,9,conventional,conventional,ai_consensus,Olive pulp extract,conventional
+460,9,conventional,conventional,ai_consensus,Curcuminoids purified from turmeric ( Curcuma longa L.),conventional
+461,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside A),conventional
+462,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase enzyme preparation from modified Pseudomonas fluorescens Biovar I,fermentation_engineered
+463,2,fermentation_native,fermentation_native,ai_consensus,"Lactobacillus acidophilus strain NP 28, Lactobacillus acidophilus strain NP51, Lactobacillus subsp. lactis strain NP7, and Pediococcus acidilactici strain NP3",fermentation_native
+464,7,conventional,conventional,bryan_same_substance,Cow's milk-derived lactoferrin,conventional
+465,7,conventional,conventional,bryan_same_substance,Cow's milk-derived lactoferrin,conventional
+466,6,chemical,chemical,bryan_same_substance,Polyglycerol polyricinoleic acid,chemical
+467,5,conventional,conventional,bryan_same_substance,Rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,conventional
+468,12,fermentation_native,fermentation_native,ai_consensus,"Preparation containing the bacterial monophages, Fo1a and S16, specific to Salmonella",fermentation_native
+469,13,fermentation_native,fermentation_native,ai_consensus,Chlorella protothecoides strain S106 flour with 40-70% lipid (algal flour),fermentation_native
+470,8,chemical,chemical,ai_consensus,Ethyl cellulose,chemical
+471,11,conventional,conventional,ai_consensus,Annatto seed extract,conventional
+472,1,fermentation_engineered,fermentation_engineered,ai_consensus,Xylanase enzyme preparation derived from Bacillus licheniformis carrying a gene encoding a modified xylanase from B. licheniformis,fermentation_engineered
+473,5,conventional,conventional,ai_consensus,Purified steviol glycosides with rebaudioside X as the principal component,conventional
+474,9,conventional,conventional,ai_consensus,Piperine derived from the fruits of Piper nigrum L (black pepper) or P. longum (long pepper),conventional
+475,12,conventional,conventional,ai_consensus,Citrus fruit extract,conventional
+476,1,fermentation_engineered,fermentation_engineered,ai_consensus,Asparaginase enzyme preparation produced by genetically modified Bacillus subtilis,fermentation_engineered
+477,8,conventional,conventional,ai_consensus,Long-chain inulin,conventional
+478,8,conventional,conventional,ai_consensus,Rice hull fiber,conventional
+479,1,fermentation_native,fermentation_native,bryan,"Beta-glucanase, cellulase, and xylanase enzyme preparation from Talaromyces emersonii",fermentation_native
+480,9,conventional,conventional,bryan,Dried aqueous extract derived from white kidney bean ( Phaseolus vulgaris ),conventional
+481,10,chemical,chemical,ai_consensus,Meso-zeaxanthin,chemical
+482,1,fermentation_native,fermentation_native,ai_consensus,Beta-glucanase and xylanase enzyme preparation from Disporotrichum dimorphosporum,fermentation_native
+483,9,conventional,conventional,ai_consensus,Aqueous extract of Emblica officinalis,conventional
+484,8,enzymatic_conversion,enzymatic_conversion,bryan,Galacto-oligosaccharides,enzymatic_conversion
+485,1,unclear,unclear,ai_consensus,Beta-galactosidase enzyme preparation,unclear
+486,6,conventional,conventional,ai_consensus,Oil from the seeds of Buglossoides arvensis,conventional
+487,15,conventional,conventional,class15_override,Dried citrus pulp,conventional
+488,12,chemical,chemical,bryan_same_substance,Benzalkonium chloride,chemical
+489,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+490,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase A2 enzyme preparation from Trichoderma reesei,fermentation_native
+491,11,conventional,conventional,bryan,Rooster combs extract,conventional
+492,6,chemical,conventional,ai_consensus,Phytosterols and phytosterol esters,disputed
+493,5,conventional,conventional,bryan,High purity steviol glycosides (minimum purity 95%),conventional
+494,6,chemical,chemical,ai_consensus,"Fatty acid ethyl ester from anchovy or menhaden oil, standardized to approximately 50 percent palmitoleic acid",chemical
+495,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+496,9,conventional,conventional,ai_consensus,Aqueous extract of Brassica oleracea var. italica Plenck seeds.,conventional
+497,9,conventional,conventional,ai_consensus,Polyphenols from the fruit of Litchi chinensis Sonn. and from leaves of Camellia sinensis (L.) Sinensis,conventional
+498,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+499,11,chemical,chemical,ai_consensus,Magnesium L-threonate hydrate,chemical
+500,9,conventional,conventional,ai_consensus,Hydroethanolic extract of Caralluma fimbriata,conventional
+501,11,chemical,chemical,bryan_same_substance,L-theanine (chemically synthesized),chemical
+502,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus acidophilus La-14,fermentation_native
+503,8,conventional,conventional,ai_consensus,Tamarind seed polysaccharide,conventional
+504,7,conventional,conventional,ai_consensus,Milk protein concentrate and milk protein isolate,conventional
+505,1,fermentation_native,fermentation_native,ai_consensus,Phosphodiesterase I enzyme preparation from Leptographium procerum,fermentation_native
+506,6,conventional,conventional,ai_consensus,"Sacha inchi oil, a vegetable oil derived from Plukenetia volubilis .",conventional
+507,1,fermentation_engineered,fermentation_engineered,ai_consensus,Amylomaltase enzyme preparation from Bacillus amyloliquefaciens carrying an amylomaltase gene from Thermus thermophiles,fermentation_engineered
+508,11,conventional,conventional,bryan,Salts from dried mineral water (65% NaCl),conventional
+509,1,fermentation_native,fermentation_native,ai_consensus,Glucose oxidase enzyme preparation derived from Penicillium chrysogenum,fermentation_native
+510,1,fermentation_engineered,fermentation_engineered,ai_consensus,Acid lactase from Aspergillus oryzae expressed in Aspergillus niger,fermentation_engineered
+511,6,chemical,chemical,ai_consensus,Citric acid esters of mono- and diglycerides,chemical
+512,5,conventional,unclear,ai_consensus,High purity Rebaudioside M,conventional
+513,13,fermentation_native,fermentation_native,ai_consensus,"Dried biomass of Euglena gracilis containing beta-1,3-glucan from Euglena gracilis",fermentation_native
+514,6,chemical,chemical,bryan,Sucrose fatty acid esters,chemical
+515,11,chemical,chemical,ai_consensus,D-beta-hydroxybutyrate ester,chemical
+516,5,conventional,conventional,ai_consensus,Steviol glycosides with rebaudioside A and stevioside as the principal components,conventional
+517,12,fermentation_native,fermentation_native,bryan_same_substance,Natamycin,fermentation_native
+518,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+519,13,fermentation_native,fermentation_native,ai_consensus,Chlorella protothecoides strain S106 flour with 40-75% protein,fermentation_native
+520,14,chemical,chemical,ai_consensus,Hydrogen gas,chemical
+521,6,chemical,chemical,ai_consensus,Conjugated linoleic acid isomers,chemical
+522,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extract,conventional
+523,11,fermentation_native,unclear,ai_consensus,L-Leucine,fermentation_native
+524,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase A2 enzyme preparation from Trichoderma reesei carrying a phospholipase A2 gene from Aspergillus nishimurae,fermentation_engineered
+525,8,conventional,conventional,ai_consensus,Pea fiber,conventional
+526,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans strain Unique IS2 spores preparation,fermentation_native
+527,6,fermentation_native,fermentation_engineered,ai_consensus,Algal oil (87% oleic acid) derived from Prototheca moriformis strain S2532,disputed
+528,12,fermentation_native,fermentation_native,ai_consensus,"Preparation containing six bacterial monophages (LIST-36, LMSP-25, LMTA-34, LMTA-57, LMTA-94 and LMTA-148) specific to Listeria monocytogenes",fermentation_native
+529,15,conventional,conventional,class15_override,Seed of Phalaris canariensis L. (canary seed),conventional
+530,9,conventional,conventional,ai_consensus,Extract of Apocynum venetum leaves,conventional
+531,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus fermentum CECT5716,fermentation_native
+532,14,chemical,chemical,ai_consensus,Complexation products of sodium tartrates with iron (III) chloride,chemical
+533,6,conventional,conventional,ai_consensus,Canola-derived lecithin/lysolecithin,conventional
+534,6,conventional,chemical,ai_consensus,Hydrogenated lecithin from soy,disputed
+535,1,fermentation_native,fermentation_native,ai_consensus,Beta-glucanase from Streptomyces violaceoruber,fermentation_native
+536,5,conventional,conventional,ai_consensus,High purity rebaudioside C,conventional
+537,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructo-oligosaccharides,enzymatic_conversion
+538,11,conventional,conventional,bryan,Potassium-rich extract from Saccharum officinarum L. (sugarcane),conventional
+539,6,conventional,conventional,ai_consensus,Fish meal-based lipid extract,conventional
+540,3,fermentation_engineered,fermentation_engineered,ai_consensus,Soybean leghemoglobin from Pichia pastoris,fermentation_engineered
+541,8,conventional,conventional,ai_consensus,Insoluble fiber from citrus peel,conventional
+542,10,conventional,conventional,ai_consensus,Lutein,conventional
+543,10,conventional,conventional,ai_consensus,Lutein esters,conventional
+544,8,conventional,conventional,ai_consensus,β-glucans from oat bran,conventional
+545,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Phosphatidylserine derived from sunflower,enzymatic_conversion
+546,4,fermentation_engineered,fermentation_engineered,ai_consensus,2'-O-fucosyllactose,fermentation_engineered
+547,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,Lacto- N -neotetraose,fermentation_engineered
+548,5,conventional,conventional,ai_consensus,High purity rebaudioside D,conventional
+549,6,fermentation_native,chemical,ai_consensus,Sodium salts of fatty acids from Mortierella alpina oil,disputed
+550,10,chemical,chemical,ai_consensus,Meso-zeaxanthin,chemical
+551,1,conventional,conventional,bryan,Aspartic protease derived from the flowers of Cynera cardunculus L.,conventional
+552,14,chemical,unclear,ai_consensus,Succinic acid,chemical
+553,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (40% docosahexaenoic acid) derived from Schizochytrium sp.,fermentation_native
+554,14,chemical,chemical,ai_consensus,Synthetic amorphous silica,chemical
+555,5,conventional,conventional,ai_consensus,High purity steviol glycosides (minimum purity 95%) consisting primarily of rebaudioside A.,conventional
+556,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extract,conventional
+557,1,fermentation_engineered,fermentation_engineered,ai_consensus,Polygalacturonase from Aspergillus tubingensis expressed in Trichoderma reesei,fermentation_engineered
+558,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pectin esterase from Aspergillus tubingensis expressed in Trichoderma reesei,fermentation_engineered
+559,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans,fermentation_native
+560,2,fermentation_native,fermentation_native,ai_consensus,Bacillus licheniformis,fermentation_native
+561,2,fermentation_native,fermentation_native,ai_consensus,Bacillus pumilus,fermentation_native
+562,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis,fermentation_native
+563,1,fermentation_native,fermentation_native,bryan,Protease from Fusarium venenatum,fermentation_native
+564,1,fermentation_native,fermentation_native,ai_consensus,Protease from Bacillus licheniformis,fermentation_native
+565,8,conventional,conventional,bryan,Fucoidan from Undaria pinnatifida,conventional
+566,1,fermentation_native,fermentation_native,ai_consensus,Mannanase from Trichoderma reesei,fermentation_native
+567,1,fermentation_native,fermentation_native,ai_consensus,Xylanase from Trichoderma reesei,fermentation_native
+568,3,fermentation_engineered,fermentation_engineered,ai_consensus,Apoaequorin,fermentation_engineered
+569,8,enzymatic_conversion,enzymatic_conversion,bryan,Galacto-oligosaccharides (GOS),enzymatic_conversion
+570,11,unclear,chemical,ai_consensus,Magnesium lactate,chemical
+571,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+572,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lactase from Bifidobacterium bifidum produced in Bacillus licheniformis,fermentation_engineered
+573,14,chemical,chemical,ai_consensus,Calcium disodium ethylenediaminetetraacetate (EDTA),chemical
+574,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase C from Pseudomonas fluorescens,fermentation_native
+575,7,conventional,conventional,bryan,Oat protein,conventional
+576,8,enzymatic_conversion,conventional,ai_consensus,Oligofructose and inulin,disputed
+577,11,conventional,conventional,bryan,Salts from dried mineral water (65% NaCl),conventional
+578,12,fermentation_native,fermentation_native,bryan,Natamycin,fermentation_native
+579,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lactase from Bifidobacterium bifidum produced in Bacillus subtilis,fermentation_engineered
+580,10,conventional,conventional,ai_consensus,Haematococcus pluvialis extract containing astaxanthin esters,conventional
+581,7,conventional,conventional,ai_consensus,Un-hydrolyzed and hydrolyzed pea protein,conventional
+582,8,conventional,conventional,ai_consensus,Inulin from Agave tequilana,conventional
+583,6,chemical,chemical,bryan,Esterified propoxylated glycerol,chemical
+584,1,fermentation_native,fermentation_native,ai_consensus,Cellulase from Penicillium funiculosum,fermentation_native
+585,12,chemical,chemical,bryan,1-methylcyclopropene complex,chemical
+586,11,chemical,chemical,ai_consensus,Taurine,chemical
+587,1,fermentation_engineered,fermentation_engineered,bryan,Acetolactate decarboxylase from Bacillus brevis produced in Bacillus licheniformis,fermentation_engineered
+588,10,conventional,conventional,ai_consensus,Zeaxanthin from Capsicum annum (paprika),conventional
+589,1,fermentation_native,fermentation_native,ai_consensus,Xylanase from Aspergillus niger,fermentation_native
+590,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone,fermentation_native
+591,2,fermentation_native,fermentation_native,ai_consensus,Streptococcus salivarius K12,fermentation_native
+592,1,fermentation_native,fermentation_native,ai_consensus,β-glucanase from Bacillus subtilis,fermentation_native
+593,12,fermentation_native,fermentation_native,ai_consensus,Colicin preparations,fermentation_native
+594,1,fermentation_engineered,fermentation_engineered,ai_consensus,α-amylase from Geobacillus stearothermophilus produced in Bacillus licheniformis,fermentation_engineered
+595,11,fermentation_native,unclear,ai_consensus,gamma -aminobutyric acid,fermentation_native
+596,15,conventional,conventional,class15_override,Breadfruit flour,conventional
+597,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans SNZ1969 spore preparation,fermentation_native
+598,1,fermentation_native,fermentation_native,ai_consensus,Thermolysin enzyme preparation derived from Geobacillus stearothermophilus,fermentation_native
+599,8,conventional,conventional,ai_consensus,Citrus fiber,conventional
+600,9,conventional,conventional,ai_consensus,Hydroxytyrosol,conventional
+601,2,fermentation_native,fermentation_native,ai_consensus,Preparation of Bacillus coagulans strain MTCC 5856 spores,fermentation_native
+602,11,unclear,fermentation_engineered,bryan,N-acetyl-D-neuraminic acid,fermentation_engineered
+603,12,fermentation_native,fermentation_native,ai_consensus,"Preparation containing the bacterial monophages, BP-63 and BP-12, specific to Salmonella",fermentation_native
+604,2,fermentation_engineered,fermentation_engineered,ai_consensus,Baker's Yeast ( Saccharomyces cerevisiae ) expressing asparaginase II,fermentation_engineered
+605,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Fructo-oligosaccharides,enzymatic_conversion
+606,14,chemical,chemical,ai_consensus,Vinyl acetate-vinyl laurate copolymers,chemical
+607,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Glucosylated steviol glycosides (minimum purity 80%),enzymatic_conversion
+608,7,conventional,conventional,ai_consensus,Pea protein concentrate,conventional
+609,7,conventional,conventional,ai_consensus,Rice protein,conventional
+610,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Isomaltodextrin,enzymatic_conversion
+611,7,conventional,conventional,ai_consensus,"Fractionated whey protein isolate containing cows milk derived lactoferrin, lactoperoxidase, and transforming growth factor β2",conventional
+612,7,conventional,conventional,ai_consensus,"Fractionated whey protein isolate containing cows milk derived lactoferrin, lactoperoxidase, and transforming growth factor β2",conventional
+613,8,conventional,conventional,bryan,Apple peel powder,conventional
+614,11,chemical,chemical,ai_consensus,Chromium polynicotinate,chemical
+615,8,conventional,conventional,bryan,High-amylose cornstarch,conventional
+616,8,chemical,chemical,ai_consensus,High-amylose cornstarch acetate,chemical
+617,1,fermentation_engineered,fermentation_engineered,bryan,α-amylase from Cytophaga sp. produced in Bacillus licheniformis,fermentation_engineered
+618,11,conventional,conventional,bryan,Purified seawater,conventional
+619,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+620,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+621,6,fermentation_native,fermentation_native,ai_consensus,Emulsified algal oil,fermentation_native
+622,6,conventional,conventional,ai_consensus,Emulsified fish oil,conventional
+623,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Fructooligosaccharides,enzymatic_conversion
+624,1,fermentation_engineered,fermentation_engineered,ai_consensus,D-allulose 3-epimerase from Arthrobacter globiformis M30 produced in Escherichia coli,fermentation_engineered
+625,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt,fermentation_native
+626,5,fermentation_engineered,fermentation_engineered,ai_consensus,Steviol glycosides produced in Saccharomyces cerevisiae,fermentation_engineered
+627,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit juice concentrate,conventional
+628,1,fermentation_native,fermentation_native,ai_consensus,"endo-1,4-beta-Xylanase from Trichoderma reesei",fermentation_native
+629,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extract,conventional
+630,12,fermentation_native,fermentation_native,ai_consensus,"Preparation containing the bacterial monophages, Fo1a and S16, specific to Salmonella",fermentation_native
+631,1,fermentation_engineered,fermentation_engineered,ai_consensus,Triacylglycerol lipase from Fusarium oxysporum produced in Trichoderma reesei,fermentation_engineered
+632,5,fermentation_engineered,fermentation_engineered,ai_consensus,Rebaudioside A from Yarrowia lipolytica,fermentation_engineered
+633,7,conventional,conventional,bryan,Concentrated milk protein with a ≥ 60:40 whey:casein ratio,conventional
+634,14,chemical,chemical,ai_consensus,Calcium chloride,chemical
+635,11,chemical,chemical,bryan,Nicotinamide riboside chloride,chemical
+636,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Phosphatidylserine derived from sunflower lecithin,enzymatic_conversion
+637,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Phosphatidylserine derived from soy lecithin,enzymatic_conversion
+638,5,conventional,conventional,ai_consensus,High purity steviol glycosides (minimum purity 97%) consisting primarily of rebaudioside A,conventional
+639,10,conventional,conventional,ai_consensus,Zeaxanthin from marigold,conventional
+640,6,chemical,chemical,bryan_same_substance,Esterified propoxylated glycerol,chemical
+641,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt,fermentation_native
+642,6,conventional,conventional,ai_consensus,Camelina oil,conventional
+643,6,enzymatic_conversion,conventional,ai_consensus,Phosphatidylserine derived from fish,disputed
+644,15,conventional,conventional,class15_override,Non-fat dry goat milk and goat whey protein,conventional
+645,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pullulanase from Bacillus deramificans and Bacillus acidopullulyticus expressed in Bacillus licheniformis,fermentation_engineered
+646,8,conventional,conventional,ai_consensus,Pecan shell fiber,conventional
+647,5,enzymatic_conversion,enzymatic_conversion,bryan,D-psicose,enzymatic_conversion
+648,6,enzymatic_conversion,conventional,ai_consensus,Monoglycerides,disputed
+649,1,fermentation_engineered,fermentation_engineered,ai_consensus,β-galactosidase enzyme preparation from Bacillus circulans produced in Bacillus subtilis,fermentation_engineered
+650,4,fermentation_engineered,fermentation_engineered,ai_consensus,2'- O -fucosyllactose,fermentation_engineered
+651,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase A1 from Talaromyces leycettanus produced in Aspergillus niger,fermentation_engineered
+652,6,conventional,conventional,ai_consensus,Gamma linolenic acid safflower oil,conventional
+653,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lysophospholipase from Aspergillus nishimurae expressed in Trichoderma reesei.,fermentation_engineered
+654,6,conventional,enzymatic_conversion,ai_consensus,Cocoa butter substitute manufactured using palm oil stearin and stearic acid,disputed
+655,6,conventional,conventional,ai_consensus,Rice bran wax,conventional
+656,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+657,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucoamylase from Penicillum oxalicum produced in Aspergillus niger,fermentation_engineered
+658,9,conventional,conventional,ai_consensus,Grapefruit extract,conventional
+659,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,Lacto- N -neotetraose,fermentation_engineered
+660,2,fermentation_native,fermentation_native,ai_consensus,"Bacillus coagulans GBI-30, 6086 spores",fermentation_native
+661,8,conventional,conventional,bryan,Fucoidan concentrate from Fucus vesiculosus,conventional
+662,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Glucosylated steviol glycosides (minimum purity 95%),enzymatic_conversion
+663,8,chemical,chemical,ai_consensus,Distarch phosphate,chemical
+664,1,fermentation_engineered,fermentation_engineered,ai_consensus,Alpha-amylase from Cytophaga sp. expressed in Bacillus licheniformis,fermentation_engineered
+665,1,conventional,chemical,bryan,Lactoperoxidase system,disputed
+666,11,conventional,conventional,bryan,Chondroitin sulfate sodium,conventional
+667,5,conventional,unclear,ai_consensus,Rebaudioside M,conventional
+668,14,chemical,chemical,bryan,Sodium formate,chemical
+669,7,conventional,conventional,ai_consensus,Cows milk-derived lactoferrin,conventional
+670,2,fermentation_native,fermentation_native,ai_consensus,"Inactivated Bacillus coagulans GBI-30, 6086",fermentation_native
+671,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides (GOS),enzymatic_conversion
+672,12,fermentation_native,fermentation_native,bryan,Preparation containing five bacterial monophages specific to Shigella spp.,fermentation_native
+673,6,fermentation_engineered,fermentation_engineered,ai_consensus,Algal fat derived from Prototheca moriformis (S7737),fermentation_engineered
+674,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Isomalto-oligosaccharides,enzymatic_conversion
+675,1,fermentation_engineered,fermentation_engineered,ai_consensus,Xylanase enzyme preparation produced by Trichoderma reesei carrying a xylanase gene from Talaromyces leycettanus,fermentation_engineered
+676,12,fermentation_native,fermentation_native,ai_consensus,Colicin preparations,fermentation_native
+677,6,fermentation_native,fermentation_native,bryan_same_substance,Docosahexaenoic acid oil produced in Schizochytrium sp.,fermentation_native
+678,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Alpha-cyclodextrin,enzymatic_conversion
+679,14,fermentation_native,fermentation_native,ai_consensus,Orange juice desugared by fermentation,fermentation_native
+680,1,fermentation_native,fermentation_engineered,ai_consensus,Alpha-L-arabinofuranosidase from Talaromyces pinophilus produced by Trichoderma reesei,disputed
+681,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Dried isomaltulose syrup,enzymatic_conversion
+682,6,conventional,conventional,ai_consensus,Canola lecithin,conventional
+683,7,conventional,conventional,ai_consensus,Canola protein isolate,conventional
+684,7,conventional,conventional,ai_consensus,Mung bean protein isolate,conventional
+685,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum strain 299v,fermentation_native
+686,9,conventional,conventional,ai_consensus,Curcumin from turmeric ( Curcuma longa L.),conventional
+687,8,conventional,conventional,ai_consensus,Inulin from Agave tequilana,conventional
+688,12,chemical,chemical,bryan_same_substance,Sodium thiocyanate,chemical
+689,1,fermentation_engineered,fermentation_engineered,bryan,Phospholipase C from Bacillus thuringiensis produced in Bacillus licheniformis,fermentation_engineered
+690,11,conventional,conventional,ai_consensus,Fruit and vegetable vitamin extract,conventional
+691,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans SANK 70258 spore preparation,fermentation_native
+692,9,conventional,conventional,bryan,Quinoa sprout extract,conventional
+693,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+694,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt (PQQ),fermentation_native
+695,12,chemical,chemical,bryan,Dimethyl ether,chemical
+696,11,conventional,conventional,bryan,Dolomite,conventional
+697,13,fermentation_native,fermentation_native,ai_consensus,Dried biomass of Euglena gracilis,fermentation_native
+698,8,fermentation_native,fermentation_native,ai_consensus,Paramylon isolate from Euglena gracilis,fermentation_native
+699,1,fermentation_native,fermentation_engineered,ai_consensus,Trehalase from Myceliophthora sepedonium produced by Aspergillus niger,disputed
+700,10,fermentation_native,fermentation_native,bryan,Paracoccus carotinifaciens extract containing carotenoids,fermentation_native
+701,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt,fermentation_native
+702,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+703,1,fermentation_native,fermentation_engineered,ai_consensus,Alpha-glucosidase from Aspergillus niger produced by Trichoderma reesi,disputed
+704,6,conventional,conventional,ai_consensus,Corn oil (by-product of ethanol production),conventional
+705,8,chemical,chemical,ai_consensus,Distarch phosphate,chemical
+706,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit extract,conventional
+707,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucose oxidase from Penicillium produced in Trichoderma reesei,fermentation_engineered
+708,1,fermentation_engineered,fermentation_engineered,ai_consensus,Triacylglycerol lipase from Rhizopus oryzae produced in Aspergillus niger,fermentation_engineered
+709,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt,fermentation_native
+710,14,chemical,chemical,ai_consensus,Basic methacrylate copolymer,chemical
+711,8,unclear,enzymatic_conversion,ai_consensus,Glucan,chemical
+712,12,chemical,chemical,bryan,Calcium acetate,chemical
+713,7,conventional,enzymatic_conversion,ai_consensus,Hydrolyzed pork cartilage,disputed
+714,1,fermentation_engineered,fermentation_engineered,ai_consensus,Subtilisin from Bacillus amyloliquefaciens produced in Bacillus subtilis,fermentation_engineered
+715,5,conventional,unclear,ai_consensus,Rebaudioside D,enzymatic_conversion
+716,7,conventional,conventional,ai_consensus,Bovine milk osteopontin,conventional
+717,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructo-oligosaccharides,enzymatic_conversion
+718,14,chemical,chemical,bryan,Calcium acid pyrophosphate,chemical
+719,8,conventional,conventional,ai_consensus,Orange pomace and enzyme-treated orange pomace,conventional
+720,6,conventional,conventional,ai_consensus,Rice bran wax,conventional
+721,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+722,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum Lp-115,fermentation_native
+723,12,chemical,chemical,bryan,Benzalkonium chloride,chemical
+724,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing six bacterial phages specific to shiga-toxin producing Escherichia coli,fermentation_native
+725,2,fermentation_native,fermentation_native,ai_consensus,"Inactivated Bacillus coagulans GBI-30, 6086",fermentation_native
+726,9,conventional,conventional,ai_consensus,Phenolic preparation from olive fruit,conventional
+727,1,fermentation_engineered,fermentation_native,bryan,Trehalase from Trichoderma reesei produced in Trichoderma reesei,disputed
+728,1,fermentation_engineered,fermentation_engineered,ai_consensus,Phospholipase C from Pseudomonas sp. 62186 produced in Bacillus licheniformis,fermentation_engineered
+729,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+730,6,fermentation_native,fermentation_native,ai_consensus,Arachidonic-acid rich oil from Mortierella alpina strain LU 166,fermentation_native
+731,6,fermentation_native,fermentation_native,bryan,Docosahexaenoic acid oil produced in Schizochytrium sp.,fermentation_native
+732,6,fermentation_native,fermentation_native,bryan_same_substance,Docosahexaenoic acid oil produced in Schizochytrium sp.,fermentation_native
+733,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+734,11,unclear,unclear,ai_consensus,Ergothioneine,unclear
+735,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+736,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus casei subsp. paracasei Lpc-37,fermentation_native
+737,3,fermentation_engineered,fermentation_engineered,ai_consensus,Soy leghemoglobin preparation from a strain of Pichia pastoris,fermentation_engineered
+738,5,conventional,unclear,ai_consensus,Thaumatin,fermentation_engineered
+739,1,fermentation_engineered,fermentation_engineered,ai_consensus,Mannanase enzyme from Talaromyces leycettanus produced in Aspergillus niger,fermentation_engineered
+740,12,fermentation_native,fermentation_native,bryan,Glycolipids from Dacryopinax spathularia,fermentation_native
+741,12,chemical,chemical,bryan,Dimethyl ether,chemical
+742,15,conventional,conventional,class15_override,Duckweed (subfamily Lemnoideae) powder,conventional
+743,1,fermentation_native,fermentation_native,ai_consensus,β-galactosidase from Papiliotrema terrestris,fermentation_native
+744,5,conventional,unclear,ai_consensus,Steviol glycosides consisting primarily of rebaudioside M,fermentation_engineered
+745,5,conventional,unclear,ai_consensus,Steviol glycosides consisting primarily of rebaudioside M,enzymatic_conversion
+746,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltogenic amylase from Geobacillus stearothermophilus produced in Bacillus subtilis,fermentation_engineered
+747,11,unclear,chemical,ai_consensus,Calcium lactate,chemical
+748,15,conventional,conventional,class15_override,Tomato powder,conventional
+749,4,fermentation_engineered,fermentation_engineered,ai_consensus,2'-O-fucosyllactose,fermentation_engineered
+750,1,fermentation_native,fermentation_native,ai_consensus,Beta-glucosidase from Aspergillus niger,fermentation_native
+751,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltogenic alpha-amylase from Bacillus stearothermophilus produced in Bacillus subtilis,fermentation_engineered
+752,12,fermentation_native,fermentation_native,bryan,"Preparation containing the bacterial monophages, BP-63 and LVR16-A, specific to Salmonella",fermentation_native
+753,12,chemical,chemical,bryan,Sodium thiocyanate,chemical
+754,6,fermentation_native,fermentation_engineered,bryan,Algal oil (87% oleic acid) derived from Prototheca moriformis strain S6697,disputed
+755,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+756,1,fermentation_native,fermentation_native,ai_consensus,"Endo-1,4-beta-glucanase from Trichoderma reesei",fermentation_native
+757,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing two bacterial phages specific to Escherichia coli O157,fermentation_native
+758,2,fermentation_native,fermentation_native,ai_consensus,"Lactobacillus helveticus R0052, Bifidobacterium longum subsp. infantis R0033, and Bifidobacterium bifidum R0071",fermentation_native
+759,5,conventional,fermentation_engineered,ai_consensus,Steviol glycosides consisting primarily of rebaudioside M produced in Yarrowia lipolytica,disputed
+760,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus curvatus DSM 18775,fermentation_native
+761,6,chemical,chemical,bryan_same_substance,Esterified propoxylated glycerol,chemical
+762,2,fermentation_native,fermentation_native,ai_consensus,Carnobacterium divergens M35 preparation,fermentation_native
+763,7,conventional,conventional,ai_consensus,Alpha-lactalbumin,conventional
+764,5,conventional,unclear,ai_consensus,Rebaudioside D,enzymatic_conversion
+765,15,conventional,conventional,bryan,Dehulled hemp seed,conventional
+766,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,3'-sialyllactose sodium salt,fermentation_engineered
+767,14,chemical,chemical,bryan_same_substance,Polyvinyl alcohol,chemical
+768,5,conventional,conventional,ai_consensus,Stevia leaf extract,conventional
+769,11,conventional,conventional,ai_consensus,Vitamin C (fruit and vegetable derived),conventional
+770,14,chemical,chemical,ai_consensus,Potassium polyaspartate,chemical
+771,7,conventional,conventional,ai_consensus,Hemp seed protein,conventional
+772,9,conventional,chemical,ai_consensus,Palmitoylated green tea catechins,disputed
+773,13,fermentation_native,fermentation_native,ai_consensus,Dried biomass of Chlamydomonas reinhardtii,fermentation_native
+774,1,fermentation_engineered,fermentation_native,bryan,Glutaminase from Bacillus licheniformis produced in Bacillus licheniformis,disputed
+775,12,fermentation_native,fermentation_native,ai_consensus,Colicin preparations,fermentation_native
+776,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (35% docosahexaenoic acid) from Schizochytrium sp. strain FCC-1324,fermentation_native
+777,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (55% docosahexaenoic acid) from Schizochytrium sp. strain FCC-3204,fermentation_native
+778,6,conventional,conventional,ai_consensus,Hemp seed oil,conventional
+779,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Isomalto-oligosaccharide mixture,enzymatic_conversion
+780,5,conventional,unclear,ai_consensus,Rebaudioside M,enzymatic_conversion
+781,11,conventional,conventional,ai_consensus,Alpha-tocopherol (fruit and vegetable derived),conventional
+782,5,conventional,conventional,ai_consensus,L-arabinose,conventional
+783,1,fermentation_engineered,fermentation_engineered,ai_consensus,Triacylglycerol lipase from Rhizopus oryzae produced in Aspergillus niger,fermentation_engineered
+784,5,conventional,conventional,ai_consensus,Siraitia grosvenorii Swingle (Luo Han Guo) fruit juice concentrate,conventional
+785,14,chemical,chemical,ai_consensus,Calcium chloride,chemical
+786,12,chemical,chemical,bryan_same_substance,Calcium propionate,chemical
+787,9,conventional,conventional,bryan,Quinoa sprout powder,conventional
+788,7,conventional,conventional,ai_consensus,Pea protein concentrate,conventional
+789,5,fermentation_native,fermentation_native,ai_consensus,Erythritol,fermentation_native
+790,5,conventional,conventional,ai_consensus,Steviol glycosides (minimum purity 95%),conventional
+791,11,chemical,chemical,bryan,Urolithin A,chemical
+792,13,fermentation_native,fermentation_native,ai_consensus,Cultured corn starch fermented by Corynebacterium glutamicum,fermentation_native
+793,13,fermentation_native,fermentation_native,ai_consensus,Cultured corn starch fermented by Corynebacterium stationis,fermentation_native
+794,13,fermentation_native,fermentation_native,bryan,"Shiitake, pea, and rice protein fermented with Lentinula edodes",fermentation_native
+795,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+796,9,conventional,conventional,bryan_same_substance,Orange extract (85% hesperidin),conventional
+797,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Fructooligosaccharides,enzymatic_conversion
+798,2,fermentation_native,fermentation_native,ai_consensus,Saccharomyces cerevisiae strain yBBS002,fermentation_native
+799,5,conventional,unclear,ai_consensus,Rebaudioside M,enzymatic_conversion
+800,9,conventional,conventional,ai_consensus,gamma-Oryzanol,conventional
+801,1,fermentation_engineered,fermentation_engineered,ai_consensus,Chymosin enzyme from Camelus dromedarius produced in Aspergillus niger,fermentation_engineered
+802,12,fermentation_native,fermentation_engineered,ai_consensus,Endolysin,disputed
+803,7,conventional,conventional,bryan,Pea protein,conventional
+804,7,conventional,conventional,bryan_same_substance,Pea protein,conventional
+805,8,conventional,conventional,bryan,Apple peel powder,conventional
+806,11,conventional,conventional,bryan_same_substance,Dolomite,conventional
+807,2,fermentation_native,fermentation_native,ai_consensus,Streptococcus salivarius M18,fermentation_native
+808,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase from Aspergillus tubingensis produced in Trichoderma reesei,fermentation_engineered
+809,7,conventional,conventional,ai_consensus,Fractionated whey protein concentrate containing 41% alpha-lactalbumin,conventional
+810,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus paracasei subsp. paracasei strain F-19e,fermentation_native
+811,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase A1 produced by Aspergillus oryzae,fermentation_native
+812,5,conventional,unclear,ai_consensus,Rebaudioside M,fermentation_engineered
+813,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum BORI,fermentation_native
+814,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium bifidum BGN4,fermentation_native
+815,4,fermentation_engineered,fermentation_engineered,bryan,2'-fucosyllactose and difucosyllactose,fermentation_engineered
+816,8,conventional,enzymatic_conversion,ai_consensus,Xylooligosaccharides from sugarcane,disputed
+817,1,fermentation_engineered,fermentation_engineered,ai_consensus,Serine endopeptidase from Malbranchea cinnamomea produced in Trichoderma reesei,fermentation_engineered
+818,5,enzymatic_conversion,enzymatic_conversion,bryan,Isomalto-oligosaccharides,enzymatic_conversion
+819,6,chemical,chemical,ai_consensus,Fatty acid ethyl esters from Alaskan Pollock,chemical
+820,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus fermentum CECT5716,fermentation_native
+821,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Glucosylated steviol glycosides,enzymatic_conversion
+822,9,conventional,conventional,ai_consensus,Curcumin,conventional
+823,5,conventional,unclear,ai_consensus,Rebaudioside E,enzymatic_conversion
+824,12,fermentation_native,fermentation_native,bryan,Bacteriocin preparations specific to Salmonella,fermentation_native
+825,1,fermentation_native,fermentation_native,bryan,Beta-galactosidase from Kluyveromyces lactis,fermentation_native
+826,9,conventional,conventional,bryan,Dihydroquercetin,conventional
+827,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing three bacterial phages specific to several Escherichia coli serotypes,fermentation_native
+828,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+829,13,fermentation_native,fermentation_native,bryan,Powdered Aspergillus oryzae grown with one or more added minerals,fermentation_native
+830,8,conventional,conventional,bryan,Chicory flour,conventional
+831,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis DE111,fermentation_native
+832,1,fermentation_native,fermentation_native,ai_consensus,Acid prolyl endopeptidase produced by Aspergillus niger,fermentation_native
+833,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+834,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing bacterial phages specific to shiga-toxin producing Escherichia coli,fermentation_native
+835,9,conventional,conventional,ai_consensus,Ilex guayusa leaf extract,conventional
+836,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (50-60% docosahexaenoic acid) from Schizochytrium sp. HS01,fermentation_native
+837,9,conventional,conventional,ai_consensus,Hydroxytyrosol,conventional
+838,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+839,5,conventional,conventional,ai_consensus,Purified steviol glycosides,conventional
+840,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus paracasei strain F19,fermentation_native
+841,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae expressing L-lactate dehydrogenase from Rhizopus oryzae,fermentation_engineered
+842,1,unclear,fermentation_native,ai_consensus,Maltogenic alpha-amylase,fermentation_engineered
+843,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (35% docosahexaenoic acid) from Schizochytrium sp. strain FCC-1324,fermentation_native
+844,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (55% docosahexaenoic acid) from Schizochytrium sp. strain FCC-3204,fermentation_native
+845,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus rhamnosus LGG,fermentation_native
+846,5,conventional,unclear,ai_consensus,Rebaudioside M,enzymatic_conversion
+847,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum ECGC 13110402,fermentation_native
+848,13,fermentation_native,fermentation_native,bryan,Pea and rice protein fermented by shiitake mycelia,fermentation_native
+849,8,conventional,conventional,ai_consensus,Inulin from artichoke,conventional
+850,6,conventional,conventional,ai_consensus,Olein from shea tree nut extract,conventional
+851,7,conventional,conventional,bryan_same_substance,Pea protein,conventional
+852,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+853,1,fermentation_native,fermentation_native,ai_consensus,Lysozyme produced by Trichoderma reesei,fermentation_native
+854,8,conventional,conventional,ai_consensus,Agave mixed fructans from Agave tequilana,conventional
+855,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis strain R0421,fermentation_native
+856,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis strain BB-12,fermentation_native
+857,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase A1 produced by Aspergillus niger,fermentation_native
+858,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Glucosylated steviol glycosides,enzymatic_conversion
+859,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+860,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (36% docosahexaenoic acid) from Schizochytrium sp. strain DHF,fermentation_native
+861,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pullulanase from Bacillus deramificans produced in Bacillus subtilis,fermentation_engineered
+862,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (40% docosahexaenoic acid) from Schizochytrium sp. strain ONC-T18,fermentation_native
+863,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-lactoglobulin produced by Trichoderma reesei,fermentation_engineered
+864,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans SNZ 1969 spore preparation,fermentation_native
+865,2,fermentation_native,fermentation_native,bryan,Lactobacillus acidophilus NCFM,fermentation_native
+866,1,fermentation_native,fermentation_native,ai_consensus,Lipase from Penicillium camemberti,fermentation_native
+867,5,conventional,unclear,ai_consensus,Rebaudioside M,fermentation_engineered
+868,9,conventional,conventional,ai_consensus,Coffee fruit extract,conventional
+869,9,conventional,conventional,ai_consensus,Ilex guayusa leaf aqueous extract,conventional
+870,9,conventional,conventional,ai_consensus,Ilex guayusa leaf hydroethanolic extract,conventional
+871,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus acidophilus DDS-1,fermentation_native
+872,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis UABla-12,fermentation_native
+873,9,conventional,conventional,ai_consensus,Cranberry extract,conventional
+874,7,conventional,conventional,bryan,Corn protein,conventional
+875,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis AD011,fermentation_native
+876,9,conventional,conventional,ai_consensus,Hydroxytyrosol,conventional
+877,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum BB536,fermentation_native
+878,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Glucosylated steviol glycosides,enzymatic_conversion
+879,7,conventional,conventional,bryan,Fava bean protein isolate,conventional
+880,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,3'-sialyllactose sodium salt,fermentation_engineered
+881,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-sialyllactose sodium salt,fermentation_engineered
+882,5,conventional,unclear,ai_consensus,Rebaudioside M,fermentation_engineered
+883,9,conventional,conventional,ai_consensus,Ilex guayusa leaf aqueous extract,conventional
+884,15,conventional,conventional,bryan,Rice bran extract,conventional
+885,14,chemical,chemical,ai_consensus,Vinyl acetate-vinyl laurate copolymer,chemical
+886,6,enzymatic_conversion,conventional,ai_consensus,Monoacylglycerides from grape seed,disputed
+887,11,fermentation_native,fermentation_native,ai_consensus,Menaquinone-7,fermentation_native
+888,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing three bacterial phages specific to Salmonella,fermentation_native
+889,9,conventional,conventional,ai_consensus,Spermidine rich wheat germ extract,conventional
+890,6,conventional,conventional,ai_consensus,Corn oil derived from distillers grains,conventional
+891,1,fermentation_native,fermentation_native,ai_consensus,Cellulase produced by Trichoderma reesei,fermentation_native
+892,6,conventional,conventional,ai_consensus,Refined shea butter,conventional
+893,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+894,9,conventional,conventional,bryan_same_substance,White mulberry leaf extract,conventional
+895,4,fermentation_engineered,fermentation_engineered,bryan,Lacto- N -neotetraose,fermentation_engineered
+896,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Alpha-galacto-oligosaccharides,enzymatic_conversion
+897,4,fermentation_engineered,fermentation_engineered,ai_consensus,2'- O -fucosyllactose,fermentation_engineered
+898,6,conventional,conventional,ai_consensus,Anhydrous milk fat,conventional
+899,6,chemical,chemical,ai_consensus,Citric acid esters of mono- and diglycerides,chemical
+900,6,conventional,conventional,ai_consensus,Corn oil,conventional
+901,9,conventional,enzymatic_conversion,ai_consensus,Glucosyl hesperidin,disputed
+902,5,chemical,chemical,ai_consensus,Neohesperidin dihydrochalcone,chemical
+903,12,conventional,conventional,bryan,Quillaia extract type 2,conventional
+904,13,fermentation_native,fermentation_native,ai_consensus,Fungal protein from fermented Fusarium sp. mycelia,fermentation_native
+905,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis SG188,fermentation_native
+906,6,conventional,conventional,ai_consensus,Wheat seed polar lipids,conventional
+907,6,conventional,conventional,ai_consensus,Wheat seed oil,conventional
+908,1,fermentation_native,fermentation_native,ai_consensus,Lipase from Penicillium camemberti,fermentation_native
+909,7,conventional,conventional,ai_consensus,Whey protein containing 41% alpha-lactalbumin,conventional
+910,5,conventional,unclear,ai_consensus,Thaumatin II,fermentation_engineered
+911,5,conventional,unclear,ai_consensus,Rebaudioside I,enzymatic_conversion
+912,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Trehalose,enzymatic_conversion
+913,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (minimum 35% DHA),fermentation_native
+914,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,Alpha-linolenic acid diacylglycerol,enzymatic_conversion
+915,11,chemical,chemical,ai_consensus,Calcium L-methylfolate,chemical
+916,9,conventional,conventional,bryan_same_substance,Dihydroquercetin,conventional
+917,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing three bacterial phages specific to Salmonella,fermentation_native
+918,7,conventional,conventional,ai_consensus,Partially defatted almond protein flour,conventional
+919,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,Lacto- N -neotetraose,fermentation_engineered
+920,5,conventional,unclear,ai_consensus,Thaumatin II,fermentation_engineered
+921,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,3'-sialyllactose sodium salt,fermentation_engineered
+922,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-sialyllactose sodium salt,fermentation_engineered
+923,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+924,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+925,4,fermentation_engineered,fermentation_engineered,ai_consensus,3-fucosyllactose,fermentation_engineered
+926,8,conventional,enzymatic_conversion,bryan,Soluble rice flour,disputed
+927,14,chemical,chemical,bryan,Polyvinyl alcohol,chemical
+928,2,fermentation_native,fermentation_native,bryan,Dried Saccharomyces cerevisiae yeast fermentate,fermentation_native
+929,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+930,12,conventional,conventional,bryan,Silk fibroin derived from Bombyx mori cocoons,conventional
+931,11,chemical,chemical,ai_consensus,Creatine monohydrate,chemical
+932,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+933,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥36% docosahexaenoic acid) from Schizochytrium sp. strain DHF,fermentation_native
+934,6,fermentation_native,fermentation_native,bryan,Algal oil (≥35% docosahexanoic acid (DHA)) derived from Schizochytrium sp. strain CABIO-A-2,fermentation_native
+935,11,chemical,chemical,bryan,L-carnitine-L-tartrate,chemical
+936,2,fermentation_native,fermentation_native,ai_consensus,Leuconostoc carnosum DSM 32756,fermentation_native
+937,2,fermentation_native,fermentation_native,ai_consensus,Staphylococcus carnosus DSM 25010,fermentation_native
+938,2,fermentation_native,fermentation_native,bryan,Pichia kluyveri DSM 33235,fermentation_native
+939,6,conventional,conventional,ai_consensus,Sunflower lecithin,conventional
+940,1,fermentation_native,fermentation_engineered,ai_consensus,Phospholipase A2 enzyme from Sus scrofa (wild pig) produced by Yarrowia lipolytica,disputed
+941,6,conventional,conventional,bryan,Oat polar lipid extract,conventional
+942,5,conventional,conventional,bryan,Whey permeate,conventional
+943,8,conventional,conventional,ai_consensus,"Citrus fiber from the peels of oranges, lemons, or limes",conventional
+944,7,conventional,enzymatic_conversion,ai_consensus,Rice protein hydrolysate,disputed
+945,13,fermentation_native,fermentation_native,ai_consensus,Fungal protein from Fusarium sp. mycelia,fermentation_native
+946,2,fermentation_native,fermentation_native,bryan,Lactobacillus plantarum strain DSM 33452,fermentation_native
+947,8,conventional,conventional,bryan,Cacao pulp and cacao fruit juice concentrate,conventional
+948,7,enzymatic_conversion,enzymatic_conversion,ai_consensus,Enzyme-treated pea protein,enzymatic_conversion
+949,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans strain DSM 17654 spore preparation,fermentation_native
+950,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum subsp. infantis DSM 33361,fermentation_native
+951,4,fermentation_engineered,fermentation_engineered,ai_consensus,3-fucosyllactose,fermentation_engineered
+952,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis strain AD011,fermentation_native
+953,2,fermentation_native,fermentation_native,ai_consensus,"Lactobacillus plantarum strain CECT 7527, CECT 7528, and CECT 7529",fermentation_native
+954,8,chemical,conventional,bryan,Fibrillated cellulose,disputed
+955,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis strain BS-MB40 PTA-122264 spore preparation,fermentation_native
+956,2,fermentation_native,fermentation_native,bryan,Bacillus subtilis ATCC SD-7280,fermentation_native
+957,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus johnsonii strain ATCC PTA-124205,fermentation_native
+958,6,fermentation_native,fermentation_native,ai_consensus,Fungal oil (≥40% arachidonic acid) from Mortierella alpina strain AF,fermentation_native
+959,11,conventional,chemical,ai_consensus,Iron milk proteinate,disputed
+960,14,chemical,chemical,ai_consensus,Hypromellose acetate succinate,chemical
+961,8,fermentation_native,fermentation_native,ai_consensus,β-glucan derived from Agrobacterium sp. CCTCC No. M2010020,fermentation_native
+962,6,conventional,conventional,ai_consensus,Rice bran wax,conventional
+963,6,fermentation_native,fermentation_native,ai_consensus,Fungal oil (≥40% arachidonic acid) from Mortierella alpina,fermentation_native
+964,1,fermentation_native,fermentation_engineered,ai_consensus,Lysophospholipase enzyme preparation from Aspergillus niger produced by Trichoderma reesei,disputed
+965,1,fermentation_native,fermentation_native,ai_consensus,Arabinase enzyme preparation produced by Aspergillus tubingensis,fermentation_native
+966,12,fermentation_native,fermentation_native,ai_consensus,Preparations containing three to eight bacteriophages specific to Campylobacter jejuni,fermentation_native
+967,3,fermentation_engineered,fermentation_engineered,bryan,Soluble egg-white protein produced by Komagataella phaffii strain GSD-1209,fermentation_engineered
+968,5,conventional,unclear,ai_consensus,Rebaudioside B,enzymatic_conversion
+969,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis Bss-19 spore preparation,fermentation_native
+970,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+971,2,fermentation_native,fermentation_native,ai_consensus,Bacillus clausii strain 088AE spore preparation,fermentation_native
+972,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Pectin hydrolysate from carrot pomace,enzymatic_conversion
+973,8,conventional,conventional,ai_consensus,Maple wood fiber,conventional
+974,1,fermentation_native,fermentation_native,ai_consensus,Maltogenic alpha-amylase enzyme preparation produced by Bacillus subtilis,fermentation_native
+975,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltogenic alpha-amylase enzyme preparation produced by Bacillus licheniformis carrying the gene coding for maltogenic alpha-amylase from Geobacillus stearothermophilus,fermentation_engineered
+976,11,fermentation_native,fermentation_native,bryan,Sodium hyaluronate,fermentation_native
+977,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,D-tagatose produced via novel enzymatic cascade,enzymatic_conversion
+978,9,conventional,conventional,ai_consensus,Hydrolyzed aqueous olive pulp extract,conventional
+979,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pectin esterase enzyme preparation produced by Aspergillus oryzae expressing a pectin esterase gene from A. tubingensis,fermentation_engineered
+980,15,conventional,conventional,class15_override,Dry whole milk,conventional
+981,1,fermentation_engineered,fermentation_engineered,ai_consensus,Sterol esterase enzyme preparation produced by Trichoderma reesei expressing a gene encoding sterol esterase from Melanocarpus albomyces,fermentation_engineered
+982,1,fermentation_engineered,fermentation_engineered,ai_consensus,Polygalacturonase enzyme preparation produced by Aspergillus oryzae expressing a polygalacturonase gene from A. tubingensis Mosseray,fermentation_engineered
+983,5,conventional,conventional,ai_consensus,Purified steviol glycosides from the leaves of Stevia rebaudiana (Bertoni),conventional
+984,15,conventional,conventional,class15_override,Wolffia globosa,conventional
+985,2,fermentation_native,fermentation_native,bryan,Bifidobacterium longum subsp. infantis strain ATCC SD 6720,fermentation_native
+986,13,fermentation_native,fermentation_native,ai_consensus,Chlorella sorokiniana powder and C. sorokiniana micro powder,fermentation_native
+987,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+988,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus fermentum LfQi6,fermentation_native
+989,1,fermentation_engineered,fermentation_engineered,bryan,Bacillus subtilis expressing a modified gene encoding a variant of the wild-type subtilisin from B. clausii,fermentation_engineered
+990,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructooligosaccharides,enzymatic_conversion
+991,1,fermentation_native,fermentation_native,ai_consensus,Chitosanase enzyme preparation produced by Bacillus subtilis,fermentation_native
+992,9,conventional,conventional,bryan,White mulberry ( Morus alba Linn) leaf extract,conventional
+993,11,chemical,chemical,bryan_same_substance,L-carnitine-L-tartrate,chemical
+994,5,conventional,conventional,bryan,"Miracle fruit ( Synsepalum dulcificum ), in pulp, powder, or protein forms",conventional
+995,8,fermentation_native,fermentation_native,ai_consensus,β-glucans from Antrodia cinnamomea strain ATCC 200183,fermentation_native
+996,14,chemical,chemical,ai_consensus,Synthetic amorphous silica,chemical
+997,12,conventional,conventional,ai_consensus,"Chitosan and beta -1,3-glucans from white button mushrooms ( Agaricus bisporus )",conventional
+998,8,conventional,conventional,bryan_same_substance,Corn bran arabinoxylan,conventional
+999,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+1000,10,conventional,conventional,ai_consensus,Phycocyanin-rich extract of Galdieria sulphuraria ( G. sulphuraria strain FCC3424),conventional
+1001,3,fermentation_engineered,fermentation_engineered,ai_consensus,Myoglobin preparation from a strain of Pichia pastoris expressing the myoglobin gene from Bos taurus,fermentation_engineered
+1002,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve strain MCC1274,fermentation_native
+1003,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum subsp. infantis M-63,fermentation_native
+1004,8,enzymatic_conversion,enzymatic_conversion,bryan,Maltosyltrehalose syrup,enzymatic_conversion
+1005,7,conventional,conventional,ai_consensus,β-Lactoglobulin from cow milk,conventional
+1006,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructooligosaccharides,enzymatic_conversion
+1007,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis strain R0179,fermentation_native
+1008,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥45% docosahexaenoic acid) from Aurantiochytrium limacinum TKD-1,fermentation_native
+1009,9,conventional,conventional,bryan,Water-soluble palm fruit extract,conventional
+1010,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M obtained by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni),enzymatic_conversion
+1011,1,fermentation_engineered,fermentation_engineered,ai_consensus,Alpha-amylase enzyme preparation produced by Bacillus subtilis strain AR-651 expressing the gene encoding alpha-amylase from Thermoactinomyces vulgaris,fermentation_engineered
+1012,9,conventional,conventional,ai_consensus,Powdered sap from Angelica keiskei (ashitaba) containing 8% chalcones (ashitaba sap),conventional
+1013,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus rhamnosus DSM 33156,fermentation_native
+1014,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1015,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,3'-sialyllactose sodium salt,fermentation_engineered
+1016,4,fermentation_engineered,fermentation_engineered,bryan,6'-sialyllactose sodium salt,fermentation_engineered
+1017,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+1018,12,chemical,chemical,ai_consensus,Carbon monoxide,chemical
+1019,8,conventional,conventional,ai_consensus,Agave mixed fructans from Agave tequilana Weber var. azul,conventional
+1020,7,conventional,conventional,ai_consensus,Protein from Helianthus annuus (sunflower protein),conventional
+1021,1,fermentation_native,fermentation_native,bryan,Transglutaminase enzyme preparation produced by Streptomyces mobaraensis strain M2020197,fermentation_native
+1022,2,fermentation_native,fermentation_native,ai_consensus,Streptococcus salivarius DB-B5,fermentation_native
+1023,11,chemical,chemical,ai_consensus,Monosodium L-5-methyltetrahydrofolate,chemical
+1024,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1025,1,fermentation_engineered,fermentation_engineered,ai_consensus,Pepsin A enzyme preparation produced by Pichia pastoris to overexpress the gene encoding pepsin A,fermentation_engineered
+1026,12,conventional,conventional,bryan,Silk fibroin derived from Bombyx mori cocoons,conventional
+1027,5,conventional,conventional,bryan,Miracle fruit ( Synsepalum dulcificum ) powder,conventional
+1028,2,fermentation_native,fermentation_native,ai_consensus,Metschnikowia pulcherrima DANMET-A and M. fructicola DANMET-B,fermentation_native
+1029,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1030,1,fermentation_engineered,fermentation_engineered,ai_consensus,Cellulase enzyme preparation produced by Aspergillus niger genetically engineered to express a cellulase gene from Trichoderma reesei,fermentation_engineered
+1031,7,conventional,enzymatic_conversion,ai_consensus,Barley and rice protein hydrolysate,disputed
+1032,11,chemical,unclear,ai_consensus,D-β-hydroxybutyrate,fermentation_native
+1033,13,fermentation_native,fermentation_native,ai_consensus,Hydrolyzed Saccharomyces cerevisiae,fermentation_native
+1034,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1035,4,fermentation_engineered,fermentation_engineered,bryan,Lacto- N -fucopentaose I with 2'-fucosyllactose,fermentation_engineered
+1036,14,chemical,chemical,ai_consensus,Complexation products of iron with sodium citrate,chemical
+1037,4,fermentation_engineered,fermentation_engineered,ai_consensus,3-fucosyllactose,fermentation_engineered
+1038,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing six bacteriophages (phage) specific to Salmonella enterica spp. serovars,fermentation_native
+1039,1,fermentation_native,fermentation_native,ai_consensus,Lactase enzyme preparation produced by Aspergillus oryzae,fermentation_native
+1040,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1041,15,conventional,conventional,class15_override,Dry whole milk,conventional
+1042,11,fermentation_native,fermentation_native,ai_consensus,Menaquinone-7 derived from a specific strain of Bacillus subtilis natto,fermentation_native
+1043,6,conventional,chemical,ai_consensus,Cetylated fatty acids,disputed
+1044,14,chemical,chemical,ai_consensus,Calcium disodium ethylenediaminetetraacetic acid,chemical
+1045,8,chemical,conventional,ai_consensus,Resistant dextrin from tapioca,disputed
+1046,1,fermentation_engineered,fermentation_engineered,ai_consensus,Collagenase enzyme preparation from genetically modified Streptomyces violaceoruber expressing a collagenase gene,fermentation_engineered
+1047,1,fermentation_engineered,fermentation_engineered,bryan,Lipase enzyme preparation produced by Saccharomyces cerevisiae expressing a gene encoding a lipase from Fusarium oxysporum,fermentation_engineered
+1048,1,fermentation_engineered,fermentation_engineered,ai_consensus,Aminopeptidase enzyme preparation produced by Trichoderma reesei expressing a gene encoding an aminopeptidase from Aspergillus clavatus,fermentation_engineered
+1049,6,enzymatic_conversion,conventional,ai_consensus,Medium-chain triacylglycerols,disputed
+1050,6,enzymatic_conversion,enzymatic_conversion,ai_consensus,High 2-palmitic acid vegetable oil,enzymatic_conversion
+1051,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1052,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,3'-sialyllactose sodium salt,fermentation_engineered
+1053,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-sialyllactose sodium salt,fermentation_engineered
+1054,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucose oxidase enzyme preparation produced by Aspergillus niger expressing the gene encoding glucose oxidase from A. niger,fermentation_engineered
+1055,1,fermentation_engineered,fermentation_engineered,ai_consensus,Xylanase enzyme preparation produced by Bacillus licheniformis strain expressing the xylanase gene from Chryseobacterium,fermentation_engineered
+1056,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-lactoglobulin produced by Komagataella phaffii strain yRMK-66,fermentation_engineered
+1057,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1058,14,chemical,chemical,bryan_same_substance,Polyvinyl alcohol,chemical
+1059,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,Lacto- N -neotetraose,fermentation_engineered
+1060,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1061,7,fermentation_native,fermentation_native,ai_consensus,Deactivated alkaline serine protease produced by Bacillus licheniformis strain CICC 10266,fermentation_native
+1062,2,fermentation_native,fermentation_native,bryan,Saccharomyces cerevisiae strain OYR-185,fermentation_native
+1063,2,fermentation_native,fermentation_native,ai_consensus,Weissella cibaria CMU,fermentation_native
+1064,9,conventional,conventional,ai_consensus,Whole fruit pomegranate extract,conventional
+1065,2,fermentation_native,fermentation_native,ai_consensus,Anaerobutyricum soehngenii CH106,fermentation_native
+1066,2,fermentation_native,fermentation_native,ai_consensus,Carnobacterium divergens strain M35,fermentation_native
+1067,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,Lacto- N -neotetraose,fermentation_engineered
+1068,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+1069,7,conventional,conventional,bryan_same_substance,Corn protein,conventional
+1070,12,fermentation_native,fermentation_native,ai_consensus,Preparations containing six bacteriophages (phage) specific to Salmonella enterica,fermentation_native
+1071,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucose oxidase enzyme preparation produced by Saccharomyces cerevisiae expressing a gene encoding a glucose oxidase from Aspergillus niger,fermentation_engineered
+1072,8,conventional,conventional,ai_consensus,Lemnaceae fiber,conventional
+1073,8,conventional,conventional,bryan,Corn bran arabinoxylan,conventional
+1074,4,fermentation_engineered,fermentation_engineered,bryan,3'-sialyllactose sodium salt,fermentation_engineered
+1075,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-sialyllactose sodium salt,fermentation_engineered
+1076,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+1077,6,conventional,conventional,bryan,Oat polar lipid extract,conventional
+1078,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium bifidum strain KCTC 12199BP,fermentation_native
+1079,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum strain KCTC 12200BP,fermentation_native
+1080,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve strain KCTC 12201BP,fermentation_native
+1081,2,fermentation_native,fermentation_native,bryan,Bifidobacterium infantis strain KCTC 11859BP,fermentation_native
+1082,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium lactis strain KCTC 11904BP,fermentation_native
+1083,2,fermentation_native,fermentation_native,bryan,Lactobacillus acidophilus KCTC 11906BP,fermentation_native
+1084,2,fermentation_native,fermentation_native,bryan,Lactobacillus rhamnosus KCTC 12202BP,fermentation_native
+1085,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus casei strain KCTC 12398BP,fermentation_native
+1086,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum KCTC 10782BP,fermentation_native
+1087,2,fermentation_native,fermentation_native,ai_consensus,Streptococcus thermophilus strain KCTC 11870BP,fermentation_native
+1088,2,fermentation_native,fermentation_native,ai_consensus,Lactococcus lactis strain KCTC 11865BP,fermentation_native
+1089,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus gasseri strain NCIMB 30370,fermentation_native
+1090,2,fermentation_native,fermentation_native,bryan,Bifidobacterium bifidum strain NITE BP-31,fermentation_native
+1091,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1092,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis IDCC 4301,fermentation_native
+1093,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus rhamnosus IDCC 3201,fermentation_native
+1094,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae strain BY-989 expressing a gene encoding a carbon-sulfur lyase from Citrobacter freundii,fermentation_engineered
+1095,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis strain ATCC AAN000002 spore preparation,fermentation_native
+1096,2,fermentation_native,fermentation_native,ai_consensus,Saccharomyces cerevisiae strain OYR-243,fermentation_native
+1097,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltogenic alpha-amylase enzyme preparation produced by Escherichia coli expressing a gene encoding a maltogenic alpha-amylase from Geobacillus stearothermophilus,fermentation_engineered
+1098,7,conventional,conventional,bryan,Chickpea protein concentrate,conventional
+1099,4,fermentation_engineered,fermentation_engineered,ai_consensus,3-fucosyllactose,fermentation_engineered
+1100,7,conventional,conventional,ai_consensus,Fractionated whey protein concentrate containing 41% alpha-lactalbumin,conventional
+1101,13,fermentation_native,fermentation_native,ai_consensus,Dried biomass of Chlamydomonas reinhardtii strain TAI114,fermentation_native
+1102,1,fermentation_engineered,fermentation_engineered,bryan_same_substance,Invertase enzyme preparation produced by Trichoderma reesei expressing a gene for invertase from Aspergillus niger,fermentation_engineered
+1103,7,conventional,conventional,ai_consensus,Canola protein isolate,conventional
+1104,3,fermentation_engineered,fermentation_engineered,ai_consensus,Egg-white protein produced by Komagataella phaffii ATCC GSD-1235,fermentation_engineered
+1105,6,chemical,chemical,bryan,Polyglycerol polyricinoleic acid,chemical
+1106,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside I obtained by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside I),enzymatic_conversion
+1107,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium longum subsp. infantis strain LMG 11588,fermentation_native
+1108,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum strain MCC 0537,fermentation_native
+1109,1,fermentation_native,fermentation_native,ai_consensus,β-agarase enzyme preparation produced by Streptomyces coelicolor,fermentation_native
+1110,1,fermentation_engineered,fermentation_engineered,ai_consensus,Polygalacturonase enzyme preparation produced by Trichoderma reesei expressing a gene encoding a polygalacturonase from Aspergillus kawachii,fermentation_engineered
+1111,1,fermentation_engineered,fermentation_engineered,bryan,"Endo-1,4-β-xylanase enzyme preparation produced by Bacillus subtilis expressing the gene encoding xylanase from B. subtilis",fermentation_engineered
+1112,2,fermentation_native,fermentation_native,ai_consensus,"Limosilactobacillus reuteri strain ATCC PTA-126787 and L. reuteri strain ATCC PTA-126788, in combination, on a 1:1 ratio of colony forming unit (CFU) basis",fermentation_native
+1113,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum NCIMB 30562,fermentation_native
+1114,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium breve DSM 33444,fermentation_native
+1115,6,fermentation_native,fermentation_native,ai_consensus,Fungal oil (≥40% arachidonic acid (ARA)) from Mortierella alpina strain AF,fermentation_native
+1116,6,conventional,conventional,ai_consensus,Shea stearin,conventional
+1117,13,fermentation_native,fermentation_native,ai_consensus,Mycelial biomass from Neurospora crassa,fermentation_native
+1118,11,fermentation_native,unclear,ai_consensus,Pyrroloquinoline quinone disodium salt,fermentation_native
+1119,9,conventional,conventional,ai_consensus,Olea europaea L. leaf extract,conventional
+1120,1,fermentation_native,fermentation_native,ai_consensus,α-Galactosidase enzyme preparation produced by Aspergillus niger,fermentation_native
+1121,1,fermentation_engineered,fermentation_engineered,ai_consensus,Fructanase enzyme preparation produced by Trichoderma reesei expressing the gene encoding fructanase from Lactobacillus sp.,fermentation_engineered
+1122,7,conventional,conventional,ai_consensus,Canola concentrate,conventional
+1123,6,chemical,chemical,bryan,Sucrose fatty acid esters,chemical
+1124,8,fermentation_native,conventional,bryan,β-glucans from Hericium erinaceus strain BCRC 35669,disputed
+1125,13,fermentation_native,fermentation_native,bryan,Pea protein fermented by shiitake mycelia,fermentation_native
+1126,12,chemical,chemical,bryan_same_substance,Calcium acetate,chemical
+1127,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum ATCC-202195,fermentation_native
+1128,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥35% docosahexaenoic acid) from Schizochytrium sp.,fermentation_native
+1129,13,fermentation_native,fermentation_native,bryan,Heat-killed Clostridium tyrobutyricum strain ASM#19,fermentation_native
+1130,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus rhamnosus CGMCC 21225,fermentation_native
+1131,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis ATCC BS50 PTA-127287,fermentation_native
+1132,7,conventional,enzymatic_conversion,ai_consensus,Hydrolyzed poultry protein,disputed
+1133,8,chemical,conventional,ai_consensus,Resistant dextrin from corn,disputed
+1134,12,fermentation_native,fermentation_native,ai_consensus,Bacteriophage preparation specific to Salmonella Enteritidis,fermentation_native
+1135,8,enzymatic_conversion,enzymatic_conversion,bryan,Galacto-oligosaccharides,enzymatic_conversion
+1136,15,conventional,conventional,class15_override,Dry whole goat milk,conventional
+1137,5,conventional,unclear,bryan,Protein-sucrose,conventional
+1138,9,conventional,conventional,ai_consensus,Hydroxytyrosol,conventional
+1139,1,fermentation_engineered,fermentation_engineered,ai_consensus,Transglutaminase enzyme preparation produced by Bacillus licheniformis carrying a gene encoding transglutaminase from Streptomyces mobaraensis,fermentation_engineered
+1140,5,enzymatic_conversion,enzymatic_conversion,bryan,Enzyme-modified steviol glycosides,enzymatic_conversion
+1141,11,chemical,unclear,ai_consensus,L-α-glycerophosphorylcholine,chemical
+1142,5,fermentation_engineered,fermentation_engineered,bryan,Brazzein produced by Komagataella phaffii expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1143,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis NRRL 68053,fermentation_native
+1144,5,conventional,conventional,bryan,Miracle fruit ( Synsepalum dulcificum ) powder,conventional
+1145,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-lactoglobulin produced by Aspergillus oryzae strain Ao_st0002,fermentation_engineered
+1146,1,fermentation_engineered,fermentation_engineered,ai_consensus,Nuclease enzyme preparation produced by Bacillus amyloliquefaciens expressing the gene encoding a nuclease from Serratia marcescens,fermentation_engineered
+1147,12,chemical,chemical,ai_consensus,Copper(II) ion,chemical
+1148,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1149,11,fermentation_native,fermentation_native,ai_consensus,High-selenium Saccharomyces cerevisiae yeast,fermentation_native
+1150,1,fermentation_engineered,fermentation_engineered,bryan,Triacylglycerol lipase enzyme preparation produced by Trichoderma reesei expressing a gene for triacylglycerol lipase from Thermomyces lanuginosis,fermentation_engineered
+1151,7,conventional,conventional,ai_consensus,Fava bean protein,conventional
+1152,13,fermentation_native,fermentation_native,ai_consensus,Phoenix oyster mushroom ( Pleurotus pulmonarius ) mycelia biomass,fermentation_native
+1153,6,conventional,conventional,ai_consensus,Pongamia bean oil,conventional
+1154,1,fermentation_engineered,fermentation_engineered,ai_consensus,Triacylglycerol lipase enzyme preparation produced by Komagataella phaffii expressing the gene encoding lipase from Fusarium oxysporum,fermentation_engineered
+1155,12,chemical,chemical,bryan,1-methylcyclopropene complex,chemical
+1156,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥35% docosahexaenoic acid) from Schizochytrium sp. FJRK-SCH3,fermentation_native
+1157,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1158,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum DSM 34613,fermentation_native
+1159,2,fermentation_native,fermentation_native,ai_consensus,Heyndrickxia coagulans strain MTCC 25460 spore preparation,fermentation_native
+1160,7,conventional,conventional,ai_consensus,Lemna leaf protein,conventional
+1161,1,fermentation_native,fermentation_native,ai_consensus,Triacylglycerol lipase enzyme preparation produced by Candida cylindracea,fermentation_native
+1162,6,fermentation_native,fermentation_native,ai_consensus,Fungal oil (≥38% arachidonic acid (ARA)) from Mortierella alpina FJRK-MA01,fermentation_native
+1163,12,fermentation_native,fermentation_native,ai_consensus,A preparation containing two bacteriophages (phage) specific to Salmonella enterica,fermentation_native
+1164,12,chemical,chemical,ai_consensus,Chemically synthesized analog of pediocin PA-1,chemical
+1165,11,unclear,chemical,ai_consensus,"(R)-1,3-butanediol",chemical
+1166,7,conventional,enzymatic_conversion,ai_consensus,Fava bean ( Vicia faba L.) protein hydrolysate,disputed
+1167,5,fermentation_engineered,fermentation_engineered,bryan_same_substance,Brazzein produced by Komagataella phaffii expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1168,15,conventional,conventional,class15_override,Tigernuts flour,conventional
+1169,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-sialyllactose sodium salt,fermentation_engineered
+1170,8,chemical,conventional,ai_consensus,Resistant dextrin from tapioca in powder or syrup form,disputed
+1171,3,fermentation_engineered,fermentation_engineered,ai_consensus,Collagen polypeptide produced by Escherichia coli K-12 S9188,fermentation_engineered
+1172,15,conventional,conventional,bryan,"Liquid milk, both whole and nonfat, combined with lactose and water",conventional
+1173,1,fermentation_engineered,fermentation_engineered,bryan,Invertase enzyme preparation produced by Trichoderma reesei expressing a gene for invertase from Aspergillus niger,fermentation_engineered
+1174,15,conventional,conventional,class15_override,Dry whole goat milk,conventional
+1175,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum DSM 23881,fermentation_native
+1176,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+1177,2,fermentation_native,fermentation_native,bryan,Bacillus coagulans Unique IS-2 spore preparation,fermentation_native
+1178,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside I obtained by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni (rebaudioside I),enzymatic_conversion
+1179,15,conventional,conventional,bryan,Liquid whole cow milk,conventional
+1180,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Cellobiose,enzymatic_conversion
+1181,2,fermentation_native,fermentation_native,ai_consensus,Weizmannia coagulans LMG S-31876 spore preparation,fermentation_native
+1182,9,conventional,conventional,ai_consensus,Hydroxytyrosol,conventional
+1183,5,fermentation_engineered,fermentation_engineered,ai_consensus,Monellin preparation produced by Komagataella phaffii P-MON-040 expressing a gene encoding for a modified monellin,fermentation_engineered
+1184,5,fermentation_engineered,fermentation_engineered,ai_consensus,Rebaudioside M from a modified strain of Escherichia coli BL21(DE3),fermentation_engineered
+1185,6,fermentation_native,fermentation_native,ai_consensus,"Algal oil (≥35% docosahexaenoic acid) from Schizochytrium sp. "" FJRK-SCH3""",fermentation_native
+1186,6,fermentation_native,fermentation_native,ai_consensus,"Fungal oil (≥38% arachidonic acid (ARA)) from Mortierella alpina ""FJRK-MA01""",fermentation_native
+1187,1,fermentation_engineered,fermentation_engineered,ai_consensus,Polygalacturonase enzyme preparation produced by Trichoderma reesei expressing a gene encoding polygalacturonase from Aspergillus luchuensis mut kawachii,fermentation_engineered
+1188,5,enzymatic_conversion,enzymatic_conversion,bryan,D-psicose,enzymatic_conversion
+1189,15,conventional,conventional,class15_override,Dry whole goat milk,conventional
+1190,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae strain OYR-481 expressing a gene encoding acetolactate decarboxylase from Brevibacillus brevis,fermentation_engineered
+1191,11,fermentation_engineered,fermentation_engineered,ai_consensus,Ergothioneine produced by Escherichia coli BL-21 (DE3) expressing ergothioneine synthases from Schizosaccharomyces pombe,fermentation_engineered
+1192,1,fermentation_native,fermentation_native,ai_consensus,Tannase enzyme preparation produced by Aspergillus oryzae,fermentation_native
+1193,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1194,7,conventional,conventional,ai_consensus,Partially hydrolyzed eggshell membrane powder derived from chicken eggs,conventional
+1195,1,fermentation_engineered,fermentation_engineered,ai_consensus,Chymosin enzyme preparation produced by Aspergillus niger expressing a gene encoding chymosin from Erinaceus europaeus,fermentation_engineered
+1196,1,fermentation_engineered,fermentation_engineered,ai_consensus,Triacylglycerol lipase enzyme preparation produced by Trichoderma reesei expressing a gene encoding an engineered triacylglycerol lipase from Thermomyces lanuginosus,fermentation_engineered
+1197,1,fermentation_engineered,fermentation_engineered,ai_consensus,Fructanase enzyme preparation produced by Trichoderma reesei AR-577 expressing the gene encoding fructanase from Lactobacillus crispatus,fermentation_engineered
+1198,11,conventional,unclear,ai_consensus,Inositol,enzymatic_conversion
+1199,8,conventional,conventional,ai_consensus,Rhamnogalacturonan-I,conventional
+1200,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-lactoglobulin produced by Komagataella phaffii strain VIPLA,fermentation_engineered
+1201,1,fermentation_engineered,fermentation_engineered,ai_consensus,Lipase enzyme preparation produced by Komagataella phaffii expressing a gene encoding lipase from Yarrowia lipolytica,fermentation_engineered
+1202,3,fermentation_engineered,fermentation_engineered,ai_consensus,Soy leghemoglobin preparation from a strain of Komagataella phaffii,fermentation_engineered
+1203,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M2 obtained by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1204,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus casei Zhang,fermentation_native
+1205,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum DR7,fermentation_native
+1206,5,enzymatic_conversion,enzymatic_conversion,bryan,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1207,5,fermentation_engineered,fermentation_engineered,ai_consensus,Brazzein preparation produced by Aspergillus oryzae 90402 expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1208,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -triose II,fermentation_engineered
+1209,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥35% docosahexaenoic acid) from Schizochytrium limacinum A2,fermentation_native
+1210,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucosyltransferase enzyme preparation produced by Bacillus subtilis expressing the gene encoding glucosyltransferase from Streptococcus salivarius,fermentation_engineered
+1211,7,conventional,conventional,ai_consensus,Reduced minerals goat whey,conventional
+1212,15,conventional,conventional,class15_override,Liquid whole goat milk,conventional
+1213,8,conventional,conventional,bryan,Goat milk lactose,conventional
+1214,2,fermentation_native,fermentation_native,bryan,Bacillus clausii UBBC-07 spore preparation,fermentation_native
+1215,12,fermentation_native,fermentation_native,ai_consensus,Bacteriophage (phage) preparation specific to Listeria monocytogenes,fermentation_native
+1216,8,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Galacto-oligosaccharides,enzymatic_conversion
+1217,6,fermentation_native,fermentation_native,bryan,Algal oil (≥40% docosahexaenoic acid) from Aurantiochytrium limacinum CCAP A1,fermentation_native
+1218,2,fermentation_native,fermentation_native,bryan,Bacillus subtilis NRRL 68054,fermentation_native
+1219,3,fermentation_engineered,fermentation_engineered,ai_consensus,Recombinant bovine lactoferrin isolate produced by Komagataella phaffii M020 expressing the gene encoding bovine lactoferrin,fermentation_engineered
+1220,13,fermentation_native,fermentation_native,ai_consensus,Mycelial biomass from Pleurotus pulmonarius,fermentation_native
+1221,2,fermentation_native,fermentation_native,bryan,Heyndrickxia coagulans NRRL B-67744,fermentation_native
+1222,2,fermentation_native,fermentation_native,bryan,Saccharomyces cerevisiae OYR-542,fermentation_native
+1223,9,conventional,conventional,ai_consensus,Sakura ( Prunus serrulata Lindl.) flower distillate,conventional
+1224,9,conventional,conventional,ai_consensus,Sakura ( Prunus serrulata Lindl.) flower extract,conventional
+1225,9,conventional,conventional,ai_consensus,Sakura ( Prunus speciosa ) leaf distillate,conventional
+1226,9,conventional,conventional,bryan,Orange ( Citrus sinensis ) extract,conventional
+1227,9,conventional,conventional,ai_consensus,Korean red ginseng ( Panax ginseng C.A. Meyer) root extract,conventional
+1228,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-casein produced by E. coli DSM 35048,fermentation_engineered
+1229,2,fermentation_native,fermentation_native,ai_consensus,Levilactobacillus brevis ATCC SD-7285,fermentation_native
+1230,14,fermentation_engineered,fermentation_engineered,ai_consensus,Vanillin preparation produced by Escherichia coli BL21(DE3) SI-VAN1,fermentation_engineered
+1231,2,fermentation_native,fermentation_native,ai_consensus,Bacillus velezensis PTA-127359,fermentation_native
+1232,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus paracasei DSM 28047,fermentation_native
+1233,9,conventional,conventional,ai_consensus,Sansho ( Zanthoxylum piperitum ) pepper distillate,conventional
+1234,9,conventional,conventional,ai_consensus,Sansho ( Zanthoxylum piperitum ) pepper extract,conventional
+1235,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium lactis CCTCC M 2014588,fermentation_native
+1236,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥40% docosahexaenoic acid) from Aurantiochytrium limacinum H Sc-01,fermentation_native
+1237,1,fermentation_native,fermentation_native,ai_consensus,β-glucanase enzyme preparation produced by Talaromyces versatilis,fermentation_native
+1238,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1239,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis PTA-126817,fermentation_native
+1240,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus rhamnosus ATCC PTA-126815,fermentation_native
+1241,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-lactoglobulin produced by Aspergillus oryzae,fermentation_engineered
+1242,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructooligosaccharides,enzymatic_conversion
+1243,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans M2017813 spore preparation,fermentation_native
+1244,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum DSM 21380,fermentation_native
+1245,2,fermentation_native,fermentation_native,bryan,Lactiplantibacillus plantarum DSM 21379,fermentation_native
+1246,2,fermentation_native,fermentation_native,ai_consensus,Saccharomyces cerevisiae BY-1248,fermentation_native
+1247,3,fermentation_engineered,fermentation_engineered,ai_consensus,β-Lactoglobulin produced by Kluyveromyces lactis CCTCC M20241460,fermentation_engineered
+1248,13,fermentation_native,fermentation_native,ai_consensus,Yeast biomass produced by Kluyveromyces marxianus CCTCC M 20211265,fermentation_native
+1249,3,fermentation_engineered,fermentation_engineered,ai_consensus,Ovalbumin produced by Trichoderma reesei ATCC 13631,fermentation_engineered
+1250,1,fermentation_engineered,fermentation_engineered,ai_consensus,Alternansucrase enzyme preparation produced by Escherichia coli expressing the gene encoding alternansucrase from Leuconostoc mesenteroides,fermentation_engineered
+1251,2,fermentation_engineered,fermentation_engineered,ai_consensus,"Saccharomyces cerevisiae expressing a gene encoding a cysteine-thiol lyase from Staphylococcus hominis ( S. cerevisiae ""OYR-290"")",fermentation_engineered
+1252,2,fermentation_native,fermentation_native,ai_consensus,"Saccharomyces cerevisiae ""BY-1568""",fermentation_native
+1253,10,fermentation_engineered,fermentation_engineered,ai_consensus,Lycopene preparation produced by Saccharomyces cerevisiae JZL03,fermentation_engineered
+1254,7,conventional,conventional,ai_consensus,Bovine plasma protein preparation,conventional
+1255,13,fermentation_native,fermentation_native,ai_consensus,Mycelial biomass of Fusarium compactum CGMCC 41312 (fungal protein),fermentation_native
+1256,7,conventional,conventional,ai_consensus,Lemna leaf protein,conventional
+1257,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+1258,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto-N-tetraose,fermentation_engineered
+1259,6,fermentation_native,fermentation_native,ai_consensus,Fungal oil (≥40% arachidonic acid (ARA)) from Mortierella alpina strain TKA-1,fermentation_native
+1260,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M produced by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1261,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+1262,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+1263,2,fermentation_native,fermentation_native,ai_consensus,Heyndrickxia coagulans PTA-1273661 spore preparation,fermentation_native
+1264,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus rhamnosus CGMCC18639,fermentation_native
+1265,2,fermentation_native,fermentation_native,ai_consensus,"Saccharomyces cerevisiae ""BY-1532""",fermentation_native
+1266,8,conventional,conventional,ai_consensus,Wheat fiber extract from wheat ( Triticumaestivum ),conventional
+1267,6,conventional,conventional,ai_consensus,Sunflower lecithin,conventional
+1268,13,fermentation_native,fermentation_native,ai_consensus,Mycelial biomass from Rhizomucor pusillus,fermentation_native
+1269,5,fermentation_engineered,fermentation_engineered,ai_consensus,Monellin preparation produced by Komagataella phaffii CBS 150005 expressing a gene encoding for a modified monellin,fermentation_engineered
+1270,11,fermentation_engineered,fermentation_engineered,ai_consensus,L-ergothioneine produced by Escherichia coli K-12 MG1655 expressing enzymes from Neurospora crassa and Mycolicibacterium smegmatis MC2 155,fermentation_engineered
+1271,8,enzymatic_conversion,enzymatic_conversion,ai_consensus,Short-chain fructooligosaccharides,enzymatic_conversion
+1272,4,fermentation_engineered,fermentation_engineered,bryan,Lacto- N -neotetraose,fermentation_engineered
+1273,4,fermentation_engineered,fermentation_engineered,ai_consensus,Lacto- N -tetraose,fermentation_engineered
+1274,4,fermentation_engineered,fermentation_engineered,bryan,2'-Fucosyllactose,fermentation_engineered
+1275,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,6'-Sialyllactose sodium salt,fermentation_engineered
+1276,1,fermentation_engineered,fermentation_engineered,ai_consensus,Cellulase enzyme preparation produced by Trichoderma reesei expressing a gene encoding a cellulase from Aspergillus niger,fermentation_engineered
+1277,2,fermentation_native,fermentation_native,ai_consensus,Autoclaved Parabacteroides goldsteinii RV-01,fermentation_native
+1278,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum CGMCC 6312,fermentation_native
+1279,2,fermentation_native,fermentation_native,ai_consensus,Saccharomyces cerevisiae CCTCC M2025194,fermentation_native
+1280,13,fermentation_native,fermentation_native,ai_consensus,Pleurotus pulmonarius mycelia and Chlorella vulgaris microalgae,fermentation_native
+1281,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-Fucosyllactose,fermentation_engineered
+1282,5,enzymatic_conversion,enzymatic_conversion,bryan,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1283,2,fermentation_native,fermentation_native,ai_consensus,Bacillus coagulans BC99 spore preparation,fermentation_native
+1284,3,fermentation_engineered,fermentation_engineered,ai_consensus,Recombinant bovine lactoferrin isolate produced by Komagataella phaffii Ppas_337 expressing the gene encoding bovine lactoferrin,fermentation_engineered
+1285,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae BY-927 expressing a gene encoding α-acetolactate decarboxylase enzyme from Acetobacter aceti,fermentation_engineered
+1286,5,fermentation_engineered,fermentation_engineered,bryan,Brazzein preparation produced by Zea mays expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1287,6,chemical,chemical,bryan,Sucrose oligoesters,chemical
+1288,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+1289,1,fermentation_engineered,fermentation_engineered,ai_consensus,Protein-glutamine glutaminase enzyme preparation produced by Bacillus licheniformis expressing a gene encoding protein-glutamine glutaminase from Chryseobacterium viscerum,fermentation_engineered
+1290,1,fermentation_engineered,fermentation_engineered,ai_consensus,Glucose oxidase enzyme preparation produced by Komagataella phaffii expressing a gene encoding glucose oxidase from Aspergillus niger,fermentation_engineered
+1291,9,conventional,conventional,bryan,Wattle ( Acacia longifolia ) seeds,conventional
+1292,5,chemical,chemical,ai_consensus,Citrus-derived compounded sweetener made with neohesperidin dihydrochalcone and gamma cyclodextrin,chemical
+1293,5,fermentation_engineered,fermentation_engineered,ai_consensus,Brazzein preparation produced by Komagataella phaffii RA-b expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1294,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M produced by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1295,5,fermentation_engineered,fermentation_engineered,ai_consensus,Brazzein preparation produced by Komagataella phaffii GS115 expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1296,5,fermentation_native,fermentation_native,ai_consensus,Erythritol produced through fermentation of glucose by Yarrowia lipolytica,fermentation_native
+1297,7,enzymatic_conversion,enzymatic_conversion,ai_consensus,Enzyme-hydrolyzed brown rice protein,enzymatic_conversion
+1298,4,fermentation_engineered,fermentation_engineered,bryan_same_substance,2'-fucosyllactose,fermentation_engineered
+1299,4,fermentation_engineered,fermentation_engineered,ai_consensus,3?-sialyllactose sodium salt produced via fermentation using production strain Escherichia coli SLIS109,fermentation_engineered
+1300,10,fermentation_engineered,fermentation_engineered,ai_consensus,Zeaxanthin produced via fermentation using production strain Yarrowia lipolytica CGMCC 39021,fermentation_engineered
+1301,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥45% docosahexaenoic acid from Schizochytrium sp. JDW-108),fermentation_native
+1302,9,fermentation_native,fermentation_native,bryan,Fermented grape pomace,fermentation_native
+1303,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis CGMCC5470,fermentation_native
+1304,12,fermentation_native,fermentation_native,ai_consensus,Preparation containing at least three bacteriophages (phage) specific to Listeria spp.,fermentation_native
+1305,5,fermentation_engineered,fermentation_engineered,ai_consensus,Brazzein preparation produced by Komagataella phaffii GDMCC 70101 expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1306,1,fermentation_native,fermentation_native,ai_consensus,Subtilisin enzyme preparation produced by Bacillus paralicheniformis,fermentation_native
+1307,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M produced by enzymatic treatment of steviol glycosides purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1308,8,fermentation_native,fermentation_native,bryan,β-glucan produced by Kluyveromyces marxianus CGMCC 26703,fermentation_native
+1309,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1310,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1311,11,fermentation_engineered,fermentation_engineered,ai_consensus,L-theanine produced by Escherichia coli CICC 11189s,fermentation_engineered
+1312,3,fermentation_engineered,fermentation_engineered,ai_consensus,Recombinant αS1-casein from Bos taurus produced by Escherichia coli DSM 35603,fermentation_engineered
+1313,6,fermentation_native,fermentation_native,ai_consensus,Algal oil (≥35% docosahexaenoic acid) from Schizochytrium limacinum CCAP A2,fermentation_native
+1314,2,fermentation_native,fermentation_native,ai_consensus,Bacillus pumilus SG154,fermentation_native
+1315,11,enzymatic_conversion,enzymatic_conversion,bryan,Short-chain chondroitin sulfate oligosaccharides produced from enzymatic hydrolysis of chondroitin sulfate,enzymatic_conversion
+1316,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces cerevisiae BY-1574 expressing a gene encoding an alcohol-O-acyltransferase enzyme from Cucumis melo var. Cantalupensis,fermentation_engineered
+1317,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis CGMCC18610,fermentation_native
+1318,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Enzyme-modified steviol glycosides,enzymatic_conversion
+1319,5,fermentation_engineered,fermentation_engineered,bryan,Thaumatin II preparation produced by Komagataella phaffii P-THM-354,fermentation_engineered
+1320,5,conventional,unclear,ai_consensus,Thaumatin II,fermentation_engineered
+1321,15,conventional,conventional,class15_override,A powder prepared from the dried leaves and stems of the Geraldton waxflower ( Chamelaucium uncinatum ),conventional
+1322,1,fermentation_engineered,fermentation_engineered,ai_consensus,Transglutaminase enzyme preparation produced by Escherichia coli expressing a gene encoding transglutaminase from Streptomyces mobaraensis,fermentation_engineered
+1323,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1324,6,conventional,conventional,ai_consensus,Pongamia ( Millettia pinnata (L.)) bean oil,conventional
+1325,11,fermentation_engineered,fermentation_engineered,ai_consensus,"L-ergothioneine produced by Escherichia coli SF4012 expressing enzymes encoded by the genes from E. coli BL21 (DE3), Leishmania infantum , Mycobacterium tuberculosis , Neurospora crassa , Trichoderma reesei , and Mycolicibacterium smegmatis",fermentation_engineered
+1326,5,unclear,enzymatic_conversion,ai_consensus,5-D-keto-fructose,enzymatic_conversion
+1327,2,fermentation_native,fermentation_native,bryan,Bifidobacterium breve GDMCC 62945,fermentation_native
+1328,10,fermentation_engineered,fermentation_engineered,ai_consensus,β-carotene produced by Yarrowia lipolytica CGMCC No. 33926 expressing genes from Mucor circinelloides and Y. lipolytica,fermentation_engineered
+1329,1,fermentation_native,fermentation_native,ai_consensus,Lactase enzyme preparation produced by Aspergillus oryzae,fermentation_native
+1330,5,fermentation_engineered,fermentation_engineered,ai_consensus,Mycodulcein preparation produced by Komagataella phaffii DSM 35637 expressing a gene encoding for mycodulcein from Mattirolomyces terfezioides,fermentation_engineered
+1331,1,fermentation_native,fermentation_native,ai_consensus,Phospholipase A1 enzyme preparation produced by Fusarium commune,fermentation_native
+1332,1,fermentation_engineered,fermentation_engineered,ai_consensus,Chymosin enzyme preparation produced by Kluyveromyces lactis expressing a gene encoding chymosin from Bos taurus,fermentation_engineered
+1333,8,conventional,conventional,bryan,Maize cob extract,conventional
+1334,7,conventional,conventional,bryan,Aggregated bovine plasma protein,conventional
+1335,1,fermentation_engineered,fermentation_engineered,ai_consensus,Maltogenic amylase enzyme preparation produced by Escherichia coli expressing a gene encoding maltogenic amylase from Geobacillus stearothermophilus,fermentation_engineered
+1336,2,fermentation_native,fermentation_native,ai_consensus,Lactiplantibacillus plantarum CGMCC 13008,fermentation_native
+1337,2,fermentation_native,fermentation_native,ai_consensus,Heat-killed Lacticaseibacillus paracasei 327,fermentation_native
+1338,5,fermentation_engineered,fermentation_engineered,ai_consensus,Brazzein preparation produced by a genetically engineered strain of Komagataella phaffii BG12 expressing a gene encoding for brazzein from Pentadiplandra brazzeana,fermentation_engineered
+1339,11,fermentation_engineered,fermentation_engineered,ai_consensus,"L-ergothioneine produced by Escherichia coli EG38, expressing enzymes from Mycolicibacterium smegmatis , Schizophyllum commune H4-8, and Claviceps purpurea",fermentation_engineered
+1340,11,fermentation_engineered,fermentation_engineered,ai_consensus,"L-ergothioneine produced by Escherichia coli K12 MG1655, expressing enzymes from Mycolicibacterium smegmatis , Methylobacterium pseudosasicola, Microcoleus sp. PCC 7713, and Neurospora crassa",fermentation_engineered
+1341,1,fermentation_engineered,fermentation_engineered,ai_consensus,Alternansucrase enzyme preparation produced by Escherichia coli expressing a gene encoding an alternansucrase enzyme from Leuconostoc mesenteroides,fermentation_engineered
+1342,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,D-psicose,enzymatic_conversion
+1343,11,fermentation_engineered,fermentation_engineered,ai_consensus,"L-ergothioneine produced by Escherichia coli CGMCC 24897, expressing enzymes from Trichoderma reesei ATCC 13631",fermentation_engineered
+1344,11,chemical,chemical,bryan_same_substance,L-theanine (chemically synthesized),chemical
+1345,2,fermentation_native,fermentation_native,ai_consensus,Bacillus subtilis NCIMB 30283,fermentation_native
+1346,2,fermentation_engineered,fermentation_engineered,ai_consensus,Saccharomyces pastorianus BY-1198 expressing a gene encoding an α-acetolactate decarboxylase enzyme from Acetobacter aceti,fermentation_engineered
+1347,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus plantarum KCTC 13101BP,fermentation_native
+1348,3,fermentation_engineered,fermentation_engineered,bryan,β-casein protein preparation,fermentation_engineered
+1349,14,chemical,chemical,ai_consensus,Polysorbate 65,chemical
+1350,5,enzymatic_conversion,enzymatic_conversion,bryan_same_substance,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1351,13,fermentation_native,fermentation_native,bryan,Heat-killed biomass of Xanthobacter sp. DSM 34079,fermentation_native
+1352,1,fermentation_engineered,fermentation_engineered,ai_consensus,6-phytase enzyme preparation produced by Trichoderma reesei expressing a gene encoding 6-phytase from Escherichia coli,fermentation_engineered
+1353,11,fermentation_engineered,fermentation_engineered,ai_consensus,"L-ergothioneine produced by Escherichia coli strain ERG2201 expressing genes encoding enzymes from Methylobacterium aquaticum , Trichoderma reesei , and Mycolicibacterium smegmatis",fermentation_engineered
+1354,5,enzymatic_conversion,enzymatic_conversion,bryan,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1355,5,enzymatic_conversion,enzymatic_conversion,ai_consensus,Rebaudioside M9 produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1356,5,enzymatic_conversion,enzymatic_conversion,bryan,Rebaudioside M produced by enzymatic treatment of rebaudioside A purified from the leaves of Stevia rebaudiana (Bertoni) Bertoni,enzymatic_conversion
+1357,7,fermentation_native,fermentation_native,ai_consensus,Yeast protein produced by a non-genetically engineered Saccharomyces cerevisiae strain,fermentation_native
+1358,2,fermentation_native,fermentation_native,ai_consensus,Lacticaseibacillus paracasei subsp. paracasei GDMCC 60960,fermentation_native
+1359,2,fermentation_native,fermentation_native,ai_consensus,Bifidobacterium animalis subsp. lactis CCTCC M 2013336,fermentation_native
+1360,2,fermentation_native,fermentation_native,ai_consensus,Lactobacillus gasseri strain CECT 30648,fermentation_native

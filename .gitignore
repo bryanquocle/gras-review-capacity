@@ -1,0 +1,5 @@
+build/
+build.log
+data/letters/
+__pycache__/
+*.pyc

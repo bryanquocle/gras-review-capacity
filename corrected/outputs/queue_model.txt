@@ -1,0 +1,47 @@
+Capacity needed just to keep pace with Human Food full notices: x2.35 today's throughput (161.7/yr vs 68.8/yr; baseline arrivals 67.6/yr)
+
+discipline  streamlined  capacity_x  added wait yr1 (mo)  added wait yr2 (mo)  added wait yr3 (mo)  added wait yr5 (mo)  backlog yr2 (full-eq) streamlined cleared by (yr)
+  PRIORITY         2683         1.0                 31.9                 48.1                 64.3                 96.7                    746                         >10
+  PRIORITY         2683         1.5                 17.3                 24.1                 30.9                 44.5                    677                         >10
+  PRIORITY         2683         2.5                  5.6                  4.8                  4.1                  2.7                    539                         >10
+  PRIORITY         2683         3.5                  0.5                  0.0                  0.0                  0.0                    402                         7.1
+  PRIORITY         6454         1.0                 31.9                 48.1                 64.3                 96.7                   1406                         >10
+  PRIORITY         6454         1.5                 17.3                 24.1                 30.9                 44.5                   1337                         >10
+  PRIORITY         6454         2.5                  5.6                  4.8                  4.1                  2.7                   1199                         >10
+  PRIORITY         6454         3.5                  0.5                  0.0                  0.0                  0.0                   1062                         >10
+  PRIORITY        13052         1.0                 31.9                 48.1                 64.3                 96.7                   2561                         >10
+  PRIORITY        13052         1.5                 17.3                 24.1                 30.9                 44.5                   2492                         >10
+  PRIORITY        13052         2.5                  5.6                  4.8                  4.1                  2.7                   2355                         >10
+  PRIORITY        13052         3.5                  0.5                  0.0                  0.0                  0.0                   2217                         >10
+      FIFO         2683         1.0                113.8                130.0                146.2                178.6                    746                         >10
+      FIFO         2683         1.5                 71.9                 78.7                 85.5                 99.1                    677                         >10
+      FIFO         2683         2.5                 38.3                 37.6                 36.9                 35.5                    539                         >10
+      FIFO         2683         3.5                 24.0                 20.0                 16.1                  8.2                    402                         6.7
+      FIFO         6454         1.0                229.0                245.2                261.4                293.8                   1406                         >10
+      FIFO         6454         1.5                148.7                155.5                162.3                175.9                   1337                         >10
+      FIFO         6454         2.5                 84.4                 83.7                 83.0                 81.5                   1199                         >10
+      FIFO         6454         3.5                 56.9                 52.9                 49.0                 41.1                   1062                         >10
+      FIFO        13052         1.0                430.5                446.7                462.9                495.3                   2561                         >10
+      FIFO        13052         1.5                283.0                289.8                296.6                310.2                   2492                         >10
+      FIFO        13052         2.5                165.0                164.3                163.6                162.1                   2355                         >10
+      FIFO        13052         3.5                114.4                110.5                106.5                 98.7                   2217                         >10
+
+--- Sensitivity: Starting backlog 51 (Dec 7, 2026 Inventory) vs 90 (PRIA Table 4) | streamlined=6,454 | 12-mo window ---
+discipline  capacity_x  backlog0  added wait yr1 (mo)  added wait yr2 (mo)  added wait yr3 (mo)  added wait yr5 (mo)  backlog yr2 (full-eq) streamlined cleared by (yr)
+  PRIORITY         1.0        51                 25.1                 41.3                 57.5                 89.9                   1367                         >10
+  PRIORITY         1.0        90                 31.9                 48.1                 64.3                 96.7                   1406                         >10
+  PRIORITY         2.5        51                  2.8                  2.1                  1.4                  0.0                   1160                         >10
+  PRIORITY         2.5        90                  5.6                  4.8                  4.1                  2.7                   1199                         >10
+      FIFO         1.0        51                222.2                238.4                254.6                287.0                   1367                         >10
+      FIFO         1.0        90                229.0                245.2                261.4                293.8                   1406                         >10
+      FIFO         2.5        51                 81.7                 81.0                 80.2                 78.8                   1160                         >10
+      FIFO         2.5        90                 84.4                 83.7                 83.0                 81.5                   1199                         >10
+
+--- Regulatory Alternatives: Streamlined window 12m (Proposed) vs 24m (Alt 4) vs 36m (Alt 1) | FIFO | streamlined=6,454 | backlog0=90 ---
+ window_mo  capacity_x  added wait yr1 (mo)  added wait yr2 (mo)  added wait yr3 (mo)  added wait yr5 (mo)  backlog yr2 (full-eq) streamlined cleared by (yr)
+        12         1.0                229.0                245.2                261.4                293.8                   1406                         >10
+        12         2.5                 84.4                 83.7                 83.0                 81.5                   1199                         >10
+        24         1.0                130.4                245.2                261.4                293.8                   1406                         >10
+        24         2.5                 45.0                 83.7                 83.0                 81.5                   1199                         >10
+        36         1.0                 97.6                179.5                261.4                293.8                   1029                         >10
+        36         2.5                 31.8                 57.4                 83.0                 81.5                    823                         >10

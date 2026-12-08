@@ -1,0 +1,19 @@
+Receipt -> closure, notices from GRN 671 on (received Sep 2016+), censored at Dec 07 2026; 51 pending; receipt estimated from GRN order for 163
+
+                   n pending median_days_KM closed_by_180d closed_by_270d closed_by_365d closed_by_545d
+all              705      51          288.0            13%            44%            71%            95%
+all, dated only  542       0          288.0            11%            44%            72%            95%
+2016              14       0          182.0            43%           100%           100%           100%
+2017              68       0          193.0            29%            91%           100%           100%
+2018              79       0          226.0            30%            67%            94%           100%
+2019              70       0          249.0            27%            59%            89%           100%
+2020              90       0          358.0             1%            24%            54%            92%
+2021              61       0          389.0             7%            23%            49%            82%
+2022              78       0          446.0             0%             3%            18%            86%
+2023              46       0          294.0             4%            35%            72%            96%
+2024              73       0          251.0            15%            68%            96%           100%
+2025              80      13          314.0             1%            26%            74%            96%
+2026              46      38            NaN             6%            27%            32%            32%
+
+Pending notices: est. received May 2025 to Jul 2026; waiting so far median 294 d, max 567 d; 9 have waited over a year
+

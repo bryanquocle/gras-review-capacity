@@ -1,0 +1,59 @@
+grn,class,substance,route_A,route_B,route_final,basis
+101,13,Spirulina,conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+127,13,"Spirulina, the dried biomass of Arthrospira platensis",conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+144,14,Adenosine 5'-monophosphoric acid and its monosodium and disodium salts,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+151,12,Ethanol (ethyl alcohol),unclear,chemical,chemical,no letter on file; took the coder that committed (unverified)
+224,9,trans-Resveratrol,conventional,unclear,conventional,no letter on file; took the coder that committed (unverified)
+257,11,gamma -Amino butyric acid,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+276,13,Dunaliella bardawil alga,conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+283,6,Stearidonic acid soybean oil,unclear,conventional,conventional,no letter on file; took the coder that committed (unverified); check: stearidonic acid soybean oil may come from a transgenic soybean (same rule as thaumatin)
+290,11,L-arginine,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+308,11,L-leucine,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+317,11,L-arginine,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+347,9,Caffeine,unclear,chemical,chemical,no letter on file; took the coder that committed (unverified)
+351,13,Dunaliella bardawil,conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+391,13,Spirulina ( Arthrospira platensis ),conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+394,13,"Dried biomass of Arthrospira platensis , also known as Spirulina platensis (Spirulina)",conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+417,13,Dried biomass of Arthrospira platensis also known as Spirulina platensis (spirulina),conventional,fermentation_native,conventional,Bryan rule Nov 28: cultivated microalgae = conventional
+419,11,L-alpha-glycerylphosphorylcholine,chemical,unclear,chemical,no letter on file; took the coder that committed (unverified)
+512,5,High purity Rebaudioside M,conventional,unclear,conventional,no letter on file; took the coder that committed (unverified)
+523,11,L-Leucine,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+552,14,Succinic acid,chemical,unclear,chemical,no letter on file; took the coder that committed (unverified)
+570,11,Magnesium lactate,unclear,chemical,chemical,no letter on file; took the coder that committed (unverified)
+590,11,Pyrroloquinoline quinone,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+595,11,gamma -aminobutyric acid,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+602,11,N-acetyl-D-neuraminic acid,unclear,fermentation_engineered,fermentation_engineered,no letter on file; took the coder that committed (unverified)
+625,11,Pyrroloquinoline quinone disodium salt,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+641,11,Pyrroloquinoline quinone disodium salt,fermentation_native,unclear,fermentation_native,no letter on file; took the coder that committed (unverified)
+667,5,Rebaudioside M,conventional,unclear,conventional,no letter on file; took the coder that committed (unverified)
+694,11,Pyrroloquinoline quinone disodium salt (PQQ),fermentation_native,unclear,fermentation_native,FDA response letter: non-engineered production strain
+701,11,Pyrroloquinoline quinone disodium salt,fermentation_native,unclear,fermentation_native,FDA response letter: non-engineered production strain
+709,11,Pyrroloquinoline quinone disodium salt,fermentation_native,unclear,fermentation_native,FDA response letter: non-engineered production strain
+711,8,Glucan,unclear,enzymatic_conversion,chemical,FDA response letter: glucose polymerised with heat + carbon catalyst
+715,5,Rebaudioside D,conventional,unclear,enzymatic_conversion,FDA response letter: Reb A converted by enzymes from engineered Pichia
+738,5,Thaumatin,conventional,unclear,fermentation_engineered,"FDA letter: transgenic plant expression; codebook has no slot, coded engineered (needs Bryan rule)"
+744,5,Steviol glycosides consisting primarily of rebaudioside M,conventional,unclear,fermentation_engineered,FDA response letter: engineered S. cerevisiae
+745,5,Steviol glycosides consisting primarily of rebaudioside M,conventional,unclear,enzymatic_conversion,FDA response letter: enzyme-modified stevia leaf glycosides
+747,11,Calcium lactate,unclear,chemical,chemical,FDA response letter: lime + L-lactic acid reaction
+764,5,Rebaudioside D,conventional,unclear,enzymatic_conversion,FDA response letter: yeast-mediated enzyme modification of Reb A
+780,5,Rebaudioside M,conventional,unclear,enzymatic_conversion,FDA response letter: enzyme treatment of leaf SGs
+799,5,Rebaudioside M,conventional,unclear,enzymatic_conversion,FDA response letter: enzyme treatment of Reb A
+812,5,Rebaudioside M,conventional,unclear,fermentation_engineered,FDA response letter: Reb M from engineered S. cerevisiae
+823,5,Rebaudioside E,conventional,unclear,enzymatic_conversion,FDA response letter: stevioside converted by enzymes from engineered Pichia
+842,1,Maltogenic alpha-amylase,unclear,fermentation_native,fermentation_engineered,FDA response letter: engineered S. cerevisiae expressing G. stearothermophilus gene
+846,5,Rebaudioside M,conventional,unclear,enzymatic_conversion,FDA response letter: enzyme treatment of Reb A extract
+867,5,Rebaudioside M,conventional,unclear,fermentation_engineered,FDA response letter: Reb M from Yarrowia
+882,5,Rebaudioside M,conventional,unclear,fermentation_engineered,FDA response letter: Reb M from Yarrowia
+910,5,Thaumatin II,conventional,unclear,fermentation_engineered,"FDA letter: transgenic plant expression; codebook has no slot, coded engineered (needs Bryan rule)"
+911,5,Rebaudioside I,conventional,unclear,enzymatic_conversion,FDA response letter: Reb A converted by enzymes from engineered Pichia
+920,5,Thaumatin II,conventional,unclear,fermentation_engineered,"FDA letter: transgenic plant expression; codebook has no slot, coded engineered (needs Bryan rule)"
+968,5,Rebaudioside B,conventional,unclear,enzymatic_conversion,FDA response letter: enzymatic treatment of leaf SGs
+1032,11,D-β-hydroxybutyrate,chemical,unclear,fermentation_native,"FDA response letter: Halomonas sp. KM-1 fermentation, no engineering stated"
+1118,11,Pyrroloquinoline quinone disodium salt,fermentation_native,unclear,fermentation_native,FDA response letter: non-engineered production strain
+1137,5,Protein-sucrose,conventional,unclear,conventional,FDA response letter: protein mixed into sucrose syrup
+1141,11,L-α-glycerophosphorylcholine,chemical,unclear,chemical,letter text unreadable; took the coder that committed (unverified)
+1165,11,"(R)-1,3-butanediol",unclear,chemical,chemical,letter text unreadable; took the coder that committed (unverified)
+1198,11,Inositol,conventional,unclear,enzymatic_conversion,FDA response letter: cell-free multienzyme reaction from starch
+1320,5,Thaumatin II,conventional,unclear,fermentation_engineered,"FDA letter: transgenic plant expression; codebook has no slot, coded engineered (needs Bryan rule)"
+1326,5,5-D-keto-fructose,unclear,enzymatic_conversion,enzymatic_conversion,no letter on file; took the coder that committed (unverified)
+1348,3,β-casein protein preparation,conventional,fermentation_engineered,fermentation_engineered,Bryan Nov 28: class 3 slip fixed (route_A was conventional)

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "GRAS review capacity: data and code behind a public comment on FDA's proposed GRAS rule (FDA-2025-N-3262)"
+authors:
+  - family-names: Le
+    given-names: Bryan Quoc
+    affiliation: "Mendocino Food Consulting LLC"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/bryanquocle/gras-review-capacity"
+url: "https://tools.mendocinofoodconsulting.com/gras-timeline/whitepaper/"
+keywords:
+  - GRAS
+  - FDA
+  - food safety regulation
+  - regulatory review time
+  - queueing model
+  - survival analysis

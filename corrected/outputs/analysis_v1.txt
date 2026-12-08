@@ -1,0 +1,58 @@
+[date_guard] GRN 1205: filed_dt > closed_dt -> setting filed_dt = NaT
+[date_guard] GRN 850: received_dt > filed_dt (typo in filed_dt) -> setting filed_dt = NaT
+[date_guard] GRN 1043: received_dt > filed_dt (typo in filed_dt) -> setting filed_dt = NaT
+[date_guard] GRN 828: received_dt > filed_dt (typo in received_dt) -> setting received_dt = NaT
+notices 1375 | filed date known 1316 | received known 539
+
+Outcomes: {'no_questions': 1078, 'ceased': 226, 'pending': 51, 'no_basis': 20}
+
+Review time (filed -> closure, days) by filing era:
+              n  median     p75  share_over_180  share_over_270
+year_filed                                                     
+1998-05     188   168.0  180.00            0.23            0.09
+06-10       177   179.0  214.00            0.40            0.14
+11-15       248   178.5  224.25            0.44            0.16
+16-20       352   172.0  237.50            0.42            0.16
+21-23       193   254.0  323.00            0.69            0.41
+24-26       158   159.0  182.00            0.27            0.02
+
+Pre-filing wait (received -> filed), 2017+ (n=534): median 90 d, p75 139 d, max 485 d
+by year received (median): {2016: 22.0, 2017: 28.0, 2018: 35.0, 2019: 58.0, 2020: 106.0, 2021: 108.0, 2022: 204.0, 2023: 112.0, 2024: 84.0, 2025: 134.0, 2026: 107.0}
+             count  median
+received_dt               
+2016             9    22.0
+2017            50    28.0
+2018            69    35.0
+2019            53    58.0
+2020            74   106.5
+2021            44   108.0
+2022            68   204.0
+2023            30   111.5
+2024            63    84.0
+2025            66   133.5
+2026             8   107.0
+Total (received -> closure), n=539: median 288 d, p75 384 d
+
+By class (closed notices): n, median review days (no-questions letters), share ceased
+                                n  median_review_days_NQ  median_prefiling_days  share_ceased  share_no_basis
+class_name                                                                                                   
+Biomass                        34                  245.0                  109.0          0.38           0.000
+HMO                            61                  241.5                  111.0          0.10           0.016
+Protein                        75                  213.5                   86.0          0.27           0.013
+Processing aid/antimicrobial   92                  186.5                   77.0          0.18           0.033
+Botanical                      77                  180.0                   70.0          0.34           0.078
+Nutrient                       79                  180.0                   46.5          0.24           0.000
+Carb/fiber                    129                  178.0                   86.0          0.26           0.008
+Color/carotenoid               29                  178.0                   60.0          0.14           0.000
+Lipid/oil                     166                  178.0                   66.5          0.19           0.030
+Precision-ferm protein         24                  178.0                   98.0          0.29           0.000
+Enzyme                        177                  177.5                   77.0          0.07           0.006
+Microbial strain              158                  177.0                  115.5          0.09           0.000
+Whole food                     25                  169.5                   38.5          0.20           0.000
+Other                          44                  169.0                   77.0          0.14           0.023
+Sweetener                     154                  161.0                   85.0          0.08           0.006
+
+Pending now: 51; filed-date known for 0
+Arrivals per year (filed): {2017.0: 70, 2018.0: 70, 2019.0: 68, 2020.0: 78, 2021.0: 61, 2022.0: 61, 2023.0: 71, 2024.0: 58, 2025.0: 67, 2026.0: 33}
+Closures per year (2017-2026): {2017: 54, 2018: 76, 2019: 65, 2020: 59, 2021: 70, 2022: 52, 2023: 85, 2024: 64, 2025: 73, 2026: 64}
+2021-2025 mean closures/yr: 68.80
