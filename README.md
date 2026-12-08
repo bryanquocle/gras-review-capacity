@@ -1,4 +1,5 @@
 # GRAS review capacity: data and code behind a public comment to FDA
+n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984523.svg)](https://doi.org/10.5281/zenodo.24984523)
 
 This repository holds the data, code and outputs behind a public comment on FDA's proposed rule making GRAS notification mandatory (Docket [FDA-2025-N-3262](https://www.regulations.gov/docket/FDA-2025-N-3262), 91 FR 51834, August 11, 2026). The comment was filed on December 8, 2026.
 
@@ -6,7 +7,7 @@ The comment supports mandatory notification and asks whether FDA's notice review
 
 **Author:** Bryan Quoc Le, Ph.D., Mendocino Food Consulting LLC
 **Plain-language summary:** [How Long Will FDA Take on Your GRAS Notice?](https://tools.mendocinofoodconsulting.com/gras-timeline/whitepaper/)
-**Archive and DOI:** ZENODO_DOI_PENDING
+**Archive and DOI:** [doi:10.5281/zenodo.24984523](https://doi.org/10.5281/zenodo.24984523) (all versions; v1.0.0 is [10.5281/zenodo.24984524](https://doi.org/10.5281/zenodo.24984524)). The archive includes the 644 FDA letter PDFs.
 
 ## Findings as filed
 

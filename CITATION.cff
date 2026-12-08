@@ -8,6 +8,14 @@ authors:
 version: 1.0.0
 date-released: 2026-12-08
 license: MIT
+doi: 10.5281/zenodo.24984523
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24984523
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24984524
+    description: "Version 1.0.0"
 repository-code: "https://github.com/bryanquocle/gras-review-capacity"
 url: "https://tools.mendocinofoodconsulting.com/gras-timeline/whitepaper/"
 keywords:
